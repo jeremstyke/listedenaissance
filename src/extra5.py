@@ -91,7 +91,7 @@ MORE['liste-de-naissance-jumeaux/'] = ("""
 <li>une voiture où <strong>deux sièges auto</strong> tiennent bien : vérifie avant la naissance.</li>
 </ul>
 <h2>Les aides pour les parents de jumeaux</h2>
-<p>Certaines aides sont renforcées pour les naissances multiples, notamment côté CAF et congé de maternité, qui est plus long pour des jumeaux. Renseigne-toi auprès de ta CAF et de ta caisse d'assurance maladie. Des associations de parents de jumeaux organisent aussi des bourses au matériel et des rencontres très utiles.</p>
+<p>Certaines aides sont renforcées pour les naissances multiples, notamment côté CAF et congé de maternité, qui est plus long pour des jumeaux. Renseigne-toi auprès de ta CAF et de ta caisse d'assurance maladie. Et si l'un de vous prévoit ensuite un congé parental, ce <a href="https://pdfdemarches.fr/modeles/demande-conge-parental/">modèle de demande de congé parental à l'employeur</a> fait gagner du temps. Des associations de parents de jumeaux organisent aussi des bourses au matériel et des rencontres très utiles.</p>
 """, [])
 
 MORE['liste-de-naissance-petit-appartement/'] = ("""
@@ -139,7 +139,7 @@ MORE['quand-faire-sa-liste-de-naissance/'] = ("""
 <tr><th>Déclaration de naissance</th><td>Dans les 5 jours après la naissance</td></tr>
 </tbody>
 </table>
-<p>Pour les démarches qui demandent des documents en PDF (CAF, assurance maladie), notre site partenaire <a href="https://cvlibre.com/pdf-demarches-france/">PDF Démarches France</a> t'aide à les compresser et les préparer.</p>
+<p>Pour les démarches qui demandent des documents en PDF (CAF, assurance maladie), notre site partenaire <a href="https://pdfdemarches.fr/">PDF Démarches France</a> t'aide à les compresser et les préparer.</p>
 <h2>Liste de naissance et baby shower</h2>
 <p>Si tu organises une baby shower, souvent entre le 6e et le 8e mois, crée ta liste au moins 3 semaines avant pour l'envoyer avec l'invitation. Tes invités auront le temps de choisir, et toi de profiter de la fête sans stress.</p>
 <h2>Le rythme idéal pour remplir sa liste</h2>
