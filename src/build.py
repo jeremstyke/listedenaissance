@@ -183,6 +183,19 @@ def page(path, title, desc, body, schema=None, crumbs=None, extra_head='', cls='
 
 PAGES = []
 
+# Pages retravaillées : date de mise à jour visible et dateModified (entretien du samedi)
+UPDATED = {
+  'liste-de-naissance-amazon/': '2026-11-30',
+  'liste-de-naissance-deuxieme-enfant/': '2026-11-30',
+  'liste-de-naissance-petit-budget/': '2026-11-30',
+}
+MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
+def maj_txt(slug):
+    d = UPDATED.get(slug)
+    if not d: return 'en novembre %d' % YEAR
+    y, m, j = d.split('-')
+    return 'le %d %s %s' % (int(j), MOIS[int(m) - 1], y)
+
 def ogfor(name, title, kicker, emoji, tint):
     rel = 'og/' + name + '.png'
     ogimg.make(os.path.join(OUT, rel), title, kicker, emoji, tint)
@@ -423,12 +436,12 @@ def build():
         e, t = META.get(x['slug'], ('📄', 'ciel'))
         ogp = ogfor(x['slug'].strip('/'), x['h1'], 'Guide', e, t)
         art = [{"@context": "https://schema.org", "@type": "Article", "headline": x['h1'], "description": x['desc'],
-                "inLanguage": "fr-FR", "datePublished": "2026-11-14", "dateModified": "2026-11-14",
+                "inLanguage": "fr-FR", "datePublished": "2026-11-14", "dateModified": UPDATED.get(x['slug'], "2026-11-14"),
                 "author": AUTHOR_LD, "publisher": PUBLISHER_LD, "image": BASE + '/' + ogp, "mainEntityOfPage": BASE + '/' + x['slug']}]
         b = ('<header class="cover t-%s"><span class="cover-dots" aria-hidden="true"></span><div class="wrap cover-in"><span class="cover-e" aria-hidden="true">%s</span>'
-             '<div><h1>%s</h1><p class="cover-d">%s</p><p class="cover-m">%d min de lecture, mis à jour en novembre %d, par <a href="/a-propos/" rel="author">Jérémy</a></p></div></div></header>'
+             '<div><h1>%s</h1><p class="cover-d">%s</p><p class="cover-m">%d min de lecture, mis à jour %s, par <a href="/a-propos/" rel="author">Jérémy</a></p></div></div></header>'
              '<div class="wrap art-wrap"><article class="prose">%s%s%s%s</article></div>%s') % (
-            t, e, esc(x['h1']), esc(x['desc']), mins, YEAR, toc, body, CTA, fh, related(x['slug']))
+            t, e, esc(x['h1']), esc(x['desc']), mins, maj_txt(x['slug']), toc, body, CTA, fh, related(x['slug']))
         page(x['slug'], x['title'], x['desc'], b, schema=art + fs,
              crumbs=[('Guides', 'guides/'), (x['short'], x['slug'])], cls='guide',
              og=ogp)
@@ -499,7 +512,7 @@ def build():
 
     # sitemap, robots, CNAME
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
-        '<url><loc>%s/%s</loc><lastmod>2026-11-14</lastmod></url>\n' % (BASE, p) for p in PAGES) + '</urlset>\n'
+        '<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>\n' % (BASE, p, UPDATED.get(p, '2026-11-14')) for p in PAGES) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' % BASE)
     # llms.txt : résumé du site pour les IA (généré à chaque build)

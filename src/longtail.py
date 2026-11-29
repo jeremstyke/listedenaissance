@@ -98,7 +98,7 @@ g("liste-de-naissance-minimaliste/",
   "Liste de naissance minimaliste : les 25 essentiels",
   "Une liste de naissance minimaliste, c'est l'essentiel et rien de plus. Les 25 articles qui suffisent vraiment, et tout ce qu'on peut acheter plus tard.",
   """
-<p>Une liste minimaliste ne veut pas dire se priver. Elle veut dire <strong>acheter ce qui sert vraiment</strong>, et attendre de voir le reste. Moins d'objets, moins de rangement, moins de dépenses, et une maison plus calme.</p>
+<p>Une liste minimaliste ne veut pas dire se priver. Elle veut dire <strong>acheter ce qui sert vraiment</strong>, et attendre de voir le reste. Moins d'objets, moins de rangement, moins de dépenses, et une maison plus calme. Si tu veux aussi réduire l'impact de ton matériel, vois notre <a href="{R}liste-de-naissance-ecologique/">liste de naissance écologique</a>.</p>
 {CTA}
 <h2>Les 25 essentiels</h2>
 <table>
@@ -318,7 +318,7 @@ g("cadeau-futur-papa/",
   "Cadeau pour un futur papa : 15 idées",
   "Idées de cadeaux pour un futur papa : matériel pratique, porte-bébé, livres pour jeunes pères et petites attentions pour préparer l'arrivée de bébé.",
   """
-<p>On pense souvent à la future maman et au bébé, et on oublie le futur papa. Pourtant, un cadeau pensé pour lui l'aide à se projeter et à trouver sa place. Voici des idées utiles, testées par des pères.</p>
+<p>On pense souvent à la future maman et au bébé, et on oublie le futur papa. Pourtant, un cadeau pensé pour lui l'aide à se projeter et à trouver sa place. Voici des idées utiles, pensées pour son quotidien de jeune père. Et pour la maman, on a aussi nos <a href="{R}cadeau-future-maman/">idées de cadeaux pour une future maman</a>.</p>
 {CTA}
 <h2>Pour s'occuper de bébé</h2>
 <ul>

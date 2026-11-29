@@ -82,11 +82,12 @@ def g(slug, title, h1, desc, body, faq=None, short=None):
     GUIDES.append(dict(slug=slug, title=title, h1=h1, desc=desc, body=body, faq=faq or [], short=short or h1))
 
 g("liste-de-naissance-amazon/",
-  "Liste de naissance Amazon : réduction, cadeau, avis (2026)",
+  "Liste de naissance Amazon 2026 : 15 % de réduction, mode d'emploi",
   "Liste de naissance Amazon : comment ça marche ?",
-  "Réduction jusqu'à 15 %, cadeau offert, délai de 14 jours, articles exclus : tout ce qu'il faut savoir avant de créer ta liste de naissance Amazon.",
+  "Liste de naissance Amazon : jusqu'à 15 % sur ce qui reste, délai de 14 jours, plafond, articles exclus et astuce pour Noël. Le guide pour la créer sans erreur.",
   """
-<p>La liste de naissance Amazon est gratuite et se crée en quelques minutes. Tes proches voient la liste, achètent un article, et il disparaît de la liste pour éviter les doublons. Le vrai intérêt, c'est la <strong>réduction sur les articles qui restent</strong> à la fin.</p>
+<p><strong>En bref</strong> : la liste de naissance Amazon est gratuite et ne demande pas d'abonnement Prime. Une fois ta liste active depuis 14 jours, tu peux acheter ce qui reste avec jusqu'à 15 % de réduction, de 180 jours avant à 90 jours après la date prévue ; d'après les conditions de l'offre 2026, l'économie est plafonnée à 300 € et porte sur 50 articles au plus. Les couches, le lait infantile et les articles de vendeurs tiers sont en général exclus.</p>
+<p>Le principe est simple : tes proches ouvrent ta liste, achètent un article, et il est marqué comme offert pour éviter les doublons. Chez Ma liste bébé, c'est notre choix pour le matériel de puériculture, parce que la remise de fin de liste fait vraiment baisser la facture des gros articles.</p>
 {CTA}
 <h2>La réduction de la liste de naissance</h2>
 <p>Amazon propose une remise allant jusqu'à <strong>15 %</strong> sur une sélection d'articles bébé ajoutés à ta liste. Les conditions affichées en 2026 sont les suivantes :</p>
@@ -96,7 +97,15 @@ g("liste-de-naissance-amazon/",
 <li>il faut ajouter l'article au panier <strong>depuis ta liste</strong>, sinon la remise ne s'applique pas ;</li>
 <li>seuls les articles éligibles comptent, en général ceux vendus et expédiés par Amazon. Les couches, le lait infantile et l'alimentation bébé sont souvent exclus.</li>
 </ul>
-<p>Le taux exact (10 ou 15 %) et le plafond peuvent changer selon que tu es membre Prime ou non. Amazon affiche les conditions à jour directement dans ta liste : vérifie-les avant une grosse commande comme une poussette.</p>
+<p>Le taux exact dépend de ton compte : les codes associés sont LISTE15 (en général pour les membres Prime ou en essai) et LISTE10 (comptes standard), détaillés dans notre page sur le <a href="{R}code-liste15-amazon/">code LISTE15</a>. Les conditions de l'offre 2026, valables jusqu'au 31 décembre 2026, ajoutent trois limites à connaître :</p>
+<table><thead><tr><th>Condition</th><th>Ce que ça veut dire pour toi</th></tr></thead><tbody>
+<tr><td>Liste active depuis 14 jours</td><td>Crée ta liste au plus tard au 7e mois pour acheter avant la naissance</td></tr>
+<tr><td>Période de 180 jours avant à 90 jours après le terme</td><td>Mets la vraie date prévue d'accouchement</td></tr>
+<tr><td>Économie plafonnée à 300 €</td><td>Au-delà, la remise ne s'applique plus</td></tr>
+<tr><td>50 articles au plus dans le panier</td><td>Regroupe les gros articles dans une seule commande</td></tr>
+<tr><td>Remise utilisable une fois</td><td>Pas de nouvelle remise avant 8 mois : ne la gâche pas sur une petite commande</td></tr>
+</tbody></table>
+<p>Amazon affiche les conditions à jour directement dans ta liste : vérifie-les avant une grosse commande comme une poussette. Si la remise ne s'affiche pas, notre page <a href="{R}reduction-liste-de-naissance-amazon-ne-fonctionne-pas/">réduction liste de naissance qui ne marche pas</a> passe en revue les causes.</p>
 <h2>Le cadeau de bienvenue</h2>
 <p>Amazon offre aussi un petit cadeau (une box d'échantillons ou un article au choix selon les périodes) quand tu passes une première commande depuis ta liste. Cette offre est en général réservée aux membres Prime, ou à ceux qui activent l'essai gratuit.</p>
 <h2>Créer sa liste en 4 étapes</h2>
@@ -109,13 +118,21 @@ g("liste-de-naissance-amazon/",
 <h2>Notre avis</h2>
 <p>Pour la plupart des parents, c'est la liste la plus simple : le catalogue est immense, la livraison rapide, et les proches éloignés participent en deux clics. Ses limites : pas d'articles de petits créateurs, pas de cagnotte libre comme sur certaines listes multi-boutiques, et une réduction qui ne marche que sur les articles éligibles. Beaucoup de parents combinent une liste Amazon pour le matériel et une cagnotte pour le reste.</p>
 <h2>Astuce : mets les gros articles dans ta liste</h2>
-<p>Même si tu comptes acheter la poussette ou le siège auto toi-même, ajoute-les à ta liste. Si personne ne les offre, tu les achètes avec la réduction. Sur un siège auto à 300 €, 15 % font 45 € d'économie. Pour choisir le modèle à ajouter, regarde notre <a href="{R}meilleure-poussette/">top des poussettes bébé</a>.</p>
+<p>Même si tu comptes acheter la poussette ou le siège auto toi-même, ajoute-les à ta liste. Si personne ne les offre, tu les achètes avec la réduction. Par exemple, sur un siège auto à 300 €, 15 % font 45 € d'économie. Pour choisir le modèle à ajouter, regarde notre <a href="{R}meilleure-poussette/">top des poussettes bébé</a> et notre <a href="{R}meilleur-siege-auto-bebe/">comparatif des sièges auto</a>.</p>
+<p><a href="{AMZ:siege auto bebe i-size}" rel="sponsored nofollow noopener" target="_blank">Voir les sièges auto i-Size sur Amazon</a></p>
+<h2>Liste de naissance Amazon et Noël</h2>
+<p>Si bébé arrive en début d'année, Noël tombe pile au moment où la famille cherche quoi offrir. Partage ta liste avant les fêtes : tes proches peuvent choisir un article de puériculture plutôt qu'un cadeau en double, et ce qui est acheté disparaît de la liste pour les suivants. Pense à y laisser des articles à tous les prix, des bodies au babyphone.</p>
+<p>Si ton bébé est déjà né, ajoute deux ou trois jouets adaptés à son âge : nos idées sont dans le <a href="{R}meilleurs-cadeaux-premier-noel-bebe/">top des cadeaux pour le premier Noël de bébé</a>.</p>
+<p><a href="{AMZ:jouet eveil bebe premier noel}" rel="sponsored nofollow noopener" target="_blank">Voir les jouets d'éveil sur Amazon</a></p>
+<p class="sources"><strong>Sources</strong> : conditions de la liste de naissance affichées par Amazon.fr, <a href="https://www.bonne-promo.com/odr/amazon/1986/15-pourcent-reduction-liste-naissance" target="_blank" rel="noopener">Bonne Promo, conditions de l'offre 15 % liste de naissance 2026</a> (vérifié le 30 novembre 2026)</p>
 """,
   faq=[
     ("La liste de naissance Amazon est-elle gratuite ?", "Oui. La création et le partage sont gratuits, et l'abonnement Prime n'est pas obligatoire pour créer la liste."),
     ("Quand la réduction de la liste de naissance commence-t-elle ?", "La liste doit être active depuis au moins 14 jours. La remise s'utilise ensuite de 180 jours avant à 90 jours après la date prévue d'arrivée."),
     ("Les couches sont-elles concernées par la réduction ?", "En général non : les couches, le lait infantile et l'alimentation bébé sont exclus. Amazon indique dans ta liste quels articles sont éligibles."),
     ("Mes proches voient-ils mon adresse ?", "Tes proches peuvent faire livrer le cadeau chez toi. Vérifie dans les paramètres de ta liste ce qui est affiché avant de la partager."),
+    ("Y a-t-il un plafond à la réduction de la liste de naissance Amazon ?", "Oui. D'après les conditions de l'offre 2026, l'économie est plafonnée à 300 € et porte sur 50 articles au plus. La remise ne peut ensuite pas être réutilisée avant 8 mois."),
+    ("Peut-on utiliser sa liste de naissance Amazon pour Noël ?", "Oui. Partage-la avant les fêtes : tes proches y choisissent leur cadeau sans doublon. Si bébé est déjà né, ajoute quelques jouets adaptés à son âge."),
   ],
   short="Liste de naissance Amazon : le guide")
 
@@ -154,11 +171,12 @@ g("quoi-mettre-dans-une-liste-de-naissance/",
   short="Quoi mettre dans sa liste")
 
 g("liste-de-naissance-petit-budget/",
-  "Liste de naissance petit budget : l'essentiel sans se ruiner",
-  "Liste de naissance petit budget",
-  "Comment faire une liste de naissance utile avec un petit budget : les vrais indispensables, ce qu'on peut acheter d'occasion et les astuces pour payer moins cher.",
+  "Liste de naissance petit budget 2026 : l'essentiel sans se ruiner",
+  "Liste de naissance petit budget : l'essentiel, le neuf et l'occasion",
+  "Liste de naissance petit budget : ce qui doit être neuf, ce qui se trouve d'occasion, les aides et l'astuce de Noël pour équiper bébé sans dépenser trop.",
   """
-<p>Un bébé n'a pas besoin de grand-chose les premiers mois : dormir en sécurité, être nourri, propre et au chaud. Avec un petit budget, l'idée est de <strong>mettre l'essentiel sur la liste</strong> et de ne rien acheter en double.</p>
+<p><strong>En bref</strong> : avec un petit budget, garde le neuf pour trois choses, le siège auto, le matelas et les tétines ou biberons, et cherche le reste d'occasion ou en prêt (lit, baignoire, transat, vêtements). Mets les gros articles sur ta liste : s'ils ne sont pas offerts, tu les achètes à la fin avec la remise de liste, jusqu'à 15 % sur Amazon. Et vérifie tes droits sur caf.fr, où la prime à la naissance est versée sous conditions de ressources.</p>
+<p>Un bébé n'a pas besoin de grand-chose les premiers mois : dormir en sécurité, être nourri, propre et au chaud. Avec un petit budget, l'idée est de <strong>mettre l'essentiel sur la liste</strong> et de ne rien acheter en double. Chez Ma liste bébé, on te conseille de faire la liste avant d'acheter quoi que ce soit : c'est elle qui t'évite les doublons.</p>
 {CTA}
 <h2>Ce qui doit être neuf</h2>
 <ul>
@@ -166,6 +184,10 @@ g("liste-de-naissance-petit-budget/",
 <li><strong>le matelas</strong> : pour l'hygiène et la fermeté (voir notre <a href="{R}meilleur-matelas-bebe/">sélection de matelas bébé</a>) ;</li>
 <li><strong>les tétines et biberons</strong>.</li>
 </ul>
+<p>Le siège auto, c'est aussi l'article où il ne faut pas rogner : prends un modèle homologué i-Size, au besoin d'entrée de gamme, plutôt qu'un siège d'occasion dont tu ne connais pas l'histoire. Notre <a href="{R}meilleur-siege-auto-bebe/">comparatif des sièges auto</a> couvre plusieurs budgets.</p>
+<p><a href="{AMZ:siege auto i-size groupe 0}" rel="sponsored nofollow noopener" target="_blank">Voir les sièges auto i-Size sur Amazon</a></p>
+<p>Pour le matelas, prends-le à la taille exacte du lit, souvent 60 x 120 cm, et ferme : c'est une question de sécurité, pas de confort.</p>
+<p><a href="{AMZ:matelas bebe 60x120}" rel="sponsored nofollow noopener" target="_blank">Voir les matelas bébé 60 x 120 sur Amazon</a></p>
 <h2>Ce qui se trouve facilement d'occasion</h2>
 <p>Le lit à barreaux, la baignoire, le transat, le tapis d'éveil, les vêtements et même la poussette (si le pliage et les freins fonctionnent bien). Garde ta liste pour le neuf et demande à ton entourage ce qu'il peut prêter.</p>
 <h2>Les 5 astuces qui font vraiment économiser</h2>
@@ -177,7 +199,13 @@ g("liste-de-naissance-petit-budget/",
 <li><strong>Propose des cadeaux de groupe</strong> pour les gros articles : poussette, siège auto.</li>
 </ol>
 <p>Dans notre <a href="{R}checklist/">checklist</a>, filtre sur « Indispensable » : il te reste une trentaine d'articles, pas plus.</p>
+<h2>Petit budget et fêtes de fin d'année : l'astuce de Noël</h2>
+<p>Si ta liste est prête en décembre, Noël devient ton allié : la famille cherche quoi offrir, et un article de puériculture utile vaut mieux qu'une peluche de plus. Partage ta liste avant les fêtes, avec des articles à tous les prix. Nos idées de <a href="{R}cadeau-naissance-utile-noel/">cadeaux de naissance utiles pour Noël</a> peuvent servir de message à tes proches.</p>
+<p>Pour les achats que tu feras toi-même, compare le prix sur plusieurs semaines : une vraie baisse se juge par rapport au prix le plus bas des 30 jours précédents, comme on l'explique dans notre page <a href="{R}black-friday-liste-de-naissance-2026/">Black Friday et liste de naissance</a>.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.caf.fr/" target="_blank" rel="noopener">caf.fr, simulation des prestations</a>, <a href="https://www.quechoisir.org/decryptage-sieges-auto-la-reglementation-n4541/" target="_blank" rel="noopener">UFC-Que Choisir, Sièges auto : la réglementation</a> (vérifié le 30 novembre 2026)</p>
 """,
+  faq=[("Que mettre en priorité sur une liste de naissance petit budget ?", "Le siège auto i-Size, le matelas, les biberons et tétines, puis le lit, la poussette ou un porte-bébé. Le reste peut venir d'occasion, d'un prêt ou plus tard."),
+       ("Peut-on demander des cadeaux de naissance pour Noël ?", "Oui. Si ta liste est prête en décembre, partage-la avant les fêtes : tes proches offriront un article utile plutôt qu'un cadeau en double.")],
   short="Petit budget")
 
 g("liste-de-naissance-jumeaux/",
@@ -229,11 +257,12 @@ g("liste-de-naissance-petit-appartement/",
   short="Petit appartement")
 
 g("liste-de-naissance-deuxieme-enfant/",
-  "Liste de naissance 2e enfant : quoi demander ?",
+  "Liste de naissance deuxième enfant : quoi demander en 2026 ?",
   "Liste de naissance pour un deuxième enfant",
-  "Pour un deuxième bébé, on a déjà presque tout. Voici quoi mettre dans une liste de naissance pour un 2e enfant : ce qu'il faut remplacer et les idées utiles.",
+  "Liste de naissance pour un deuxième enfant : ce qu'il faut remplacer, le matériel à ajouter selon l'âge de l'aîné, les idées pour lui et un message sans gêne.",
   """
-<p>Pour un deuxième enfant, la question n'est plus « qu'est-ce qu'il nous faut ? » mais « <strong>qu'est-ce qu'il faut remplacer ou compléter ?</strong> ». Une liste reste utile : ta famille voudra offrir quelque chose.</p>
+<p><strong>En bref</strong> : une liste de naissance pour un deuxième enfant est plus courte que la première : on y met ce qu'il faut remplacer (matelas, tétines, biberons, siège auto ancien ou accidenté), ce qu'il faut en plus pour deux enfants (planche à roulettes ou poussette double, deuxième lit, porte-bébé) et un cadeau pour l'aîné. Depuis le 1er septembre 2024, seuls les sièges auto homologués R129 (i-Size) se vendent neufs dans l'Union européenne.</p>
+<p>Pour un deuxième enfant, la question n'est plus « qu'est-ce qu'il nous faut ? » mais « <strong>qu'est-ce qu'il faut remplacer ou compléter ?</strong> ». Une liste reste utile : ta famille voudra offrir quelque chose, et chez Ma liste bébé on pense qu'il vaut mieux l'orienter vers ce qui manque vraiment que recevoir un troisième doudou.</p>
 {CTA}
 <h2>Ce qu'il faut souvent remplacer</h2>
 <ul>
@@ -250,6 +279,19 @@ g("liste-de-naissance-deuxieme-enfant/",
 <li><strong>un cadeau pour l'aîné</strong> « de la part du bébé » : ça aide beaucoup à accueillir le petit frère ou la petite sœur.</li>
 </ul>
 <p>Coche dans notre <a href="{R}checklist/">checklist</a> ce que tu as déjà : il ne te restera que les manques.</p>
+<h2>Le matériel à ajouter, selon l'âge de l'aîné</h2>
+<p>C'est là que se trouve la vraie dépense d'un deuxième bébé : tout ce qui permet de sortir et de dormir avec deux enfants. Mets ces articles sur ta liste en premier, ce sont de bons cadeaux à plusieurs.</p>
+<p><strong>Aîné de 18 mois à 3 ans</strong> : une planche à roulettes se fixe à l'arrière de la poussette du bébé, et le grand monte dessus quand il fatigue. Vérifie la compatibilité avec ta poussette avant de l'ajouter.</p>
+<p><a href="{AMZ:planche a roulettes poussette}" rel="sponsored nofollow noopener" target="_blank">Voir les planches à roulettes sur Amazon</a></p>
+<p><strong>Écart de moins de 18 mois</strong> : regarde une poussette double, côte à côte (plus large) ou l'une derrière l'autre (plus longue). Mesure tes portes et ton coffre avant de choisir. Nos critères sont dans <a href="{R}comment-choisir-sa-poussette/">comment choisir sa poussette</a>.</p>
+<p><a href="{AMZ:poussette double}" rel="sponsored nofollow noopener" target="_blank">Voir les poussettes doubles sur Amazon</a></p>
+<p><strong>Deux chambres</strong> : un babyphone vidéo qui accepte une deuxième caméra évite d'avoir deux écrans sur la table de nuit. Notre <a href="{R}meilleur-babyphone/">comparatif des babyphones</a> t'aide à choisir.</p>
+<p><a href="{AMZ:babyphone video deux cameras}" rel="sponsored nofollow noopener" target="_blank">Voir les babyphones à deux caméras sur Amazon</a></p>
+<h2>Un bébé attendu pour l'hiver : penser à l'aîné à Noël</h2>
+<p>Si le bébé arrive autour des fêtes, Noël devient le moment idéal pour préparer le grand. Un livre sur l'arrivée d'un petit frère ou d'une petite sœur, lu ensemble avant la naissance, aide à mettre des mots sur ce qui va changer. Une poupée avec son petit matériel lui permet de s'occuper de « son » bébé pendant que tu nourris le tien.</p>
+<p><a href="{AMZ:livre enfant grand frere grande soeur naissance}" rel="sponsored nofollow noopener" target="_blank">Voir les livres pour devenir grand frère ou grande sœur</a></p>
+<p>Le plus simple : ajoute ces idées à ta liste et dis-le dans ton message. Les grands-parents seront ravis d'avoir une idée de cadeau de Noël pour l'aîné.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.quechoisir.org/decryptage-sieges-auto-la-reglementation-n4541/" target="_blank" rel="noopener">UFC-Que Choisir, Sièges auto : la réglementation</a> (vérifié le 30 novembre 2026)</p>
 """,
   short="2e enfant")
 
@@ -267,6 +309,7 @@ g("quand-faire-sa-liste-de-naissance/",
 <li><strong>6e mois</strong> : tu la partages, idéalement avant une baby shower ou un repas de famille ;</li>
 <li><strong>8e mois</strong> : tu achètes ce qui reste avec la réduction, pour avoir le siège auto et le lit avant la maternité.</li>
 </ul>
+<p>Pour caler ce calendrier sur ta grossesse, notre <a href="{R}calcul-date-accouchement/">calcul de la date d'accouchement</a> te donne le terme prévu et les mois clés.</p>
 <h2>Pourquoi ne pas attendre</h2>
 <p>Sur Amazon, la réduction ne marche que si ta liste est active depuis au moins 14 jours (voir <a href="{R}liste-de-naissance-amazon/">notre guide</a>). Et un bébé peut arriver en avance : mieux vaut avoir l'essentiel à la maison dès le 8e mois.</p>
 <h2>Et après la naissance ?</h2>
@@ -326,7 +369,7 @@ g("idees-cadeau-de-naissance/",
   "Idées cadeau de naissance",
   "Tu cherches un cadeau de naissance ? Des idées utiles par budget (moins de 20 €, 50 €, 100 €, cadeau de groupe) qui feront vraiment plaisir aux jeunes parents.",
   """
-<p>Le meilleur cadeau de naissance, c'est <strong>celui qui est sur la liste</strong>. Demande-la aux parents ! Si tu ne l'as pas, voici des idées qui servent vraiment. Tu offres pendant les fêtes ? Vois aussi notre <a href="{R}cadeau-naissance-utile-noel/">cadeau de naissance utile pour Noël</a>.</p>
+<p>Le meilleur cadeau de naissance, c'est <strong>celui qui est sur la liste</strong>. Demande-la aux parents ! Si tu ne l'as pas, voici des idées qui servent vraiment. Tu offres pendant les fêtes ? Vois aussi notre <a href="{R}cadeau-naissance-utile-noel/">cadeau de naissance utile pour Noël</a>, et pour un bébé de quelques mois, notre <a href="{R}meilleurs-cadeaux-premier-noel-bebe/">top 10 des cadeaux pour le premier Noël de bébé</a>.</p>
 <h2>Moins de 20 €</h2>
 <ul>
 <li>des bodies en taille 3 ou 6 mois (on en reçoit trop en taille naissance) ;</li>

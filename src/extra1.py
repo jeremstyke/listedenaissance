@@ -233,4 +233,6 @@ EXTRA['liste-de-naissance-deuxieme-enfant/'] = ("""
 """, [
   ("Faut-il racheter un siège auto pour un deuxième enfant ?", "Pas forcément. Il faut le remplacer s'il a subi un choc, s'il dépasse la durée de vie indiquée par le fabricant, ou s'il n'est plus aux normes. Sinon, il peut resservir."),
   ("Comment demander des cadeaux pour un deuxième enfant sans gêne ?", "Fais une liste courte, avec surtout ce qui manque vraiment, et dis-le simplement dans ton message. Ajouter un cadeau pour l'aîné est souvent très apprécié."),
+  ("Combien d'articles mettre dans une liste de naissance pour un deuxième enfant ?", "Moins que pour un premier, car une grande partie du matériel resservira : il n'y a pas de bon chiffre. Concentre-toi sur ce qu'il faut remplacer, sur le matériel pour deux enfants et sur une ou deux idées pour l'aîné."),
+  ("Peut-on réutiliser un siège auto R44 pour un deuxième enfant ?", "L'utiliser reste autorisé, mais sa vente neuve est interdite dans l'Union européenne depuis le 1er septembre 2024. S'il a plusieurs années, s'il a subi un choc ou s'il dépasse la durée indiquée par le fabricant, remplace-le par un siège i-Size."),
 ])
