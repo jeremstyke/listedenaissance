@@ -211,7 +211,7 @@ g("liste-de-naissance-petit-budget/",
 g("liste-de-naissance-jumeaux/",
   "Liste de naissance jumeaux : quoi prendre en double ?",
   "Liste de naissance pour des jumeaux",
-  "Liste de naissance jumeaux : ce qu'il faut acheter en double, ce qu'un seul exemplaire suffit, et le matériel spécial (poussette double, coussin d'allaitement jumeaux).",
+  "Liste de naissance jumeaux : ce qu'il faut acheter en double, ce qui suffit en un seul exemplaire, et le matériel spécial (poussette double, coussin jumeaux).",
   """
 <p>Avec des jumeaux, tout ne se double pas. Le secret d'une bonne liste, c'est de savoir <strong>ce qui doit être en double</strong>, ce qui se partage, et le matériel spécial jumeaux.</p>
 {CTA}
@@ -238,7 +238,7 @@ g("liste-de-naissance-jumeaux/",
 g("liste-de-naissance-petit-appartement/",
   "Liste de naissance petit appartement : le matériel compact",
   "Liste de naissance pour un petit appartement",
-  "Bébé dans un petit appartement : quel matériel choisir pour gagner de la place (poussette compacte, baignoire pliable, lit cododo) et ce qu'il vaut mieux éviter.",
+  "Bébé dans un petit appartement : quel matériel choisir pour gagner de la place (poussette compacte, baignoire pliable, lit cododo) et ce qu'il faut éviter.",
   """
 <p>Dans 40 m², chaque meuble compte. Bonne nouvelle : un bébé peut très bien vivre dans un petit logement, à condition de choisir du <strong>matériel pliable ou multifonction</strong>.</p>
 {CTA}

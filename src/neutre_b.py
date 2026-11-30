@@ -5,7 +5,7 @@ from content import g, GUIDES
 g("ou-faire-sa-liste-de-naissance/",
   "Où faire sa liste de naissance ? Comparatif des solutions",
   "Où faire sa liste de naissance ?",
-  "Site marchand, liste multi-boutiques, magasin de puériculture, cagnotte : les différentes façons de faire sa liste de naissance, leurs avantages et leurs limites.",
+  "Site marchand, liste multi-boutiques, magasin de puériculture, cagnotte : les façons de faire sa liste de naissance, leurs avantages et leurs limites.",
   """
 <p>Il n'existe pas une seule bonne façon de faire sa liste de naissance. Tout dépend de ce que tu veux recevoir, de tes proches et de ta façon d'acheter. Voici les grandes options, sans parti pris.</p>
 <h2>1. La liste sur un grand site marchand</h2>
