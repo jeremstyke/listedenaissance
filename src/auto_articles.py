@@ -2179,3 +2179,64 @@ g("meilleurs-cadeaux-premier-noel-bebe/",
        ("Quel jouet offrir à un bébé de 9 mois pour Noël ?", "Un jouet qu'il peut empiler ou pousser : pyramide d'anneaux, gobelets à empiler ou chariot de marche indiqué dès 9 mois. Vérifie toujours l'âge sur l'emballage et l'absence de mention « moins de 36 mois »."),
        ("Un jouet marqué « 3 ans et plus » est-il dangereux pour un bébé ?", "Il peut l'être : selon la DGCCRF, cette mention signale souvent de petites pièces qu'un bébé pourrait avaler. Garde ces jouets pour plus tard ou pour les aînés, hors de portée du bébé.")],
   short="Top 10 cadeaux premier Noël bébé")
+
+AUTO_META['cadeau-1-an-bebe/'] = ('🎂', 'miel')
+g("cadeau-1-an-bebe/",
+  "Cadeau 1 an bébé : idées par budget et jouets adaptés à 12 mois",
+  "Cadeau pour les 1 an de bébé : quoi offrir à 12 mois ?",
+  "Quel cadeau pour les 1 an de bébé ? Jouets adaptés à 12 mois classés par budget, règles de sécurité à vérifier et idées souvenirs pour le premier anniversaire.",
+  """
+<p><strong>En bref</strong> : pour les 1 an de bébé, le cadeau qui sert le plus est un jouet qui accompagne ses premiers pas et ses premières manipulations : chariot de marche, cubes à empiler, boîte à formes ou livres cartonnés. Compte environ 15 à 30 € pour un petit jouet, 40 à 80 € pour un chariot ou une première draisienne d'intérieur. Vérifie toujours le marquage CE et l'absence de la mention « ne convient pas aux enfants de moins de 36 mois ».</p>
+<p>Un <strong>cadeau pour les 1 an de bébé</strong>, c'est un peu particulier : il ne se souviendra pas de la fête, mais il va jouer avec ce que tu offres pendant des mois. À 12 mois, beaucoup d'enfants se mettent debout, se tiennent aux meubles, mettent tout dans des boîtes puis le ressortent. Chez Ma liste bébé, on te conseille de partir de ce qu'il fait déjà, et de viser un cran au-dessus.</p>
+{CTA}
+<h2>Les idées de cadeaux pour 1 an, classées par budget</h2>
+<table><thead><tr><th>Budget</th><th>Idées</th><th>Ce que ça travaille</th></tr></thead><tbody>
+<tr><td>Moins de 20 €</td><td>Livre cartonné à toucher, gobelets à empiler, balle souple, jouet de bain</td><td>Les mains, les mots, la découverte</td></tr>
+<tr><td>20 à 40 €</td><td>Boîte à formes, cubes en bois ou en tissu, instruments de musique pour bébé, porteur simple</td><td>Attraper, emboîter, faire du bruit</td></tr>
+<tr><td>40 à 80 €</td><td>Chariot de marche, petite table d'activités, tour d'empilement en bois</td><td>Les premiers pas, l'équilibre</td></tr>
+<tr><td>Plus de 80 € ou à plusieurs</td><td>Porteur à bascule, cabane en tissu, triangle de motricité, mobilier à sa taille</td><td>Grimper, se cacher, bouger</td></tr>
+</tbody></table>
+<p>Ces fourchettes sont des repères constatés dans les grandes enseignes : les prix changent selon les marques et les périodes, surtout en décembre. Regarde le prix du jour avant d'acheter.</p>
+<h2>Les jouets qui aident à marcher</h2>
+<p>C'est le cadeau le plus logique à cet âge. Le chariot de marche se pousse à deux mains et sert aussi de coffre à jouets. Choisis-en un lourd et stable, avec des roues qui freinent un peu, pour qu'il ne parte pas devant l'enfant sur un parquet. Les modèles en bois font souvent un double usage avec des cubes rangés dedans.</p>
+<p><a href="{AMZ:chariot de marche bebe bois}" rel="sponsored nofollow noopener" target="_blank">Voir les chariots de marche</a></p>
+<p>Le porteur (le petit véhicule sur lequel on s'assoit et qu'on pousse avec les pieds) arrive souvent un peu plus tard, quand l'enfant marche bien. Regarde l'âge indiqué sur le modèle : certains sont prévus dès 12 mois, d'autres à partir de 18 mois.</p>
+<p><a href="{AMZ:porteur bebe 12 mois}" rel="sponsored nofollow noopener" target="_blank">Voir les porteurs dès 12 mois</a></p>
+<h2>Les jouets d'éveil adaptés à 12 mois</h2>
+<p>Autour de 1 an, l'enfant adore remplir, vider, empiler et faire tomber. Les jouets simples gagnent presque toujours sur les jouets à boutons et à lumières : une boîte à formes, une pyramide d'anneaux ou des gobelets à empiler se transforment en dix jeux différents.</p>
+<ul>
+<li><strong>La boîte à formes</strong> : au début, il sortira les pièces plus qu'il ne les rentrera. C'est normal, et c'est déjà un jeu.</li>
+<li><strong>Les cubes</strong> : en bois pour construire, en tissu pour taper dedans sans risque.</li>
+<li><strong>Les instruments</strong> : tambourin, maracas, xylophone. Un vrai succès, un peu moins pour les voisins.</li>
+</ul>
+<p><a href="{AMZ:boite a formes bebe bois}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes à formes</a></p>
+<p><a href="{AMZ:instruments musique bebe 12 mois}" rel="sponsored nofollow noopener" target="_blank">Voir les instruments de musique pour bébé</a></p>
+<h2>Les livres, un cadeau qui dure</h2>
+<p>Un livre cartonné à toucher ou à soulever des rabats se lit des dizaines de fois. À cet âge, l'enfant montre du doigt, tourne les pages épaisses et réclame la même histoire tous les soirs. On a réuni nos titres préférés dans notre sélection des <a href="{R}meilleurs-livres-bebe/">meilleurs livres pour bébé</a>.</p>
+<p><a href="{AMZ:livre cartonne bebe 1 an}" rel="sponsored nofollow noopener" target="_blank">Voir les livres cartonnés pour 1 an</a></p>
+<h2>Les cadeaux souvenirs du premier anniversaire</h2>
+<p>Si les parents croulent déjà sous les jouets, un cadeau souvenir fait souvent plus plaisir : un livre de naissance à remplir, un cadre pour l'empreinte de la main ou du pied, une boîte à souvenirs avec le premier bonnet et le bracelet de maternité. Ce sont des cadeaux pour les parents autant que pour l'enfant, et ils se gardent des années.</p>
+<p><a href="{AMZ:kit empreinte bebe cadre}" rel="sponsored nofollow noopener" target="_blank">Voir les kits d'empreinte</a></p>
+<p>Autre idée qui ne prend pas de place : verser une petite somme sur son livret ou participer à un gros équipement dont les parents ont besoin pour la suite, comme un siège auto du groupe suivant. Demande-leur avant.</p>
+<h2>Les règles de sécurité à vérifier avant d'acheter</h2>
+<p>Selon les conseils publiés par le ministère de l'Économie (Bercy infos), un jouet vendu en France doit porter le <strong>marquage CE</strong>, qui atteste que le fabricant l'a conçu selon les exigences de sécurité. Pour un enfant de 1 an, quelques réflexes simples :</p>
+<ul>
+<li><strong>Lis l'avertissement d'âge</strong> : la mention « Attention ! Ne convient pas aux enfants de moins de 36 mois », écrite ou sous forme de pictogramme, signale un jouet à éviter. Il contient souvent des pièces qu'un bébé pourrait avaler.</li>
+<li><strong>Méfie-toi des aimants</strong> : ils peuvent être avalés et sont dangereux. Garde les jeux magnétiques des grands loin du bébé.</li>
+<li><strong>Vérifie les piles</strong> : dans un jouet, elles ne doivent pas être faciles à sortir. Un compartiment fermé par une vis est un bon signe.</li>
+<li><strong>Achète sur un site de confiance</strong> : sur les places de marché, regarde qui vend vraiment le produit, et méfie-toi des jouets très bon marché sans marque ni notice en français.</li>
+<li><strong>Consulte RappelConso</strong> : le site officiel liste les jouets rappelés. Un coup d'œil avant d'acheter suffit.</li>
+</ul>
+<p>Pense aussi aux jouets des aînés : un frère ou une cousine de 5 ans laisse vite traîner des petites pièces pendant la fête.</p>
+<h2>Les erreurs fréquentes</h2>
+<p><strong>Offrir trop grand.</strong> Un tricycle ou un jeu de construction « 3 ans et plus » restera dans un placard deux ans, et peut être dangereux d'ici là. <strong>Offrir trop gros</strong> sans demander : une cuisine en bois ou un toboggan prennent une place que les parents n'ont pas forcément. <strong>Offrir en double</strong> : à 1 an, toute la famille pense au chariot de marche. Le plus simple est de demander aux parents, ou de regarder s'ils ont gardé leur liste. Notre page sur <a href="{R}materiel-bebe-chez-les-grands-parents/">le matériel bébé chez les grands-parents</a> peut aussi donner des idées si tu le gardes souvent chez toi.</p>
+<p>Si l'anniversaire tombe près des fêtes et que toute la famille se retrouve, un <a href="https://qui-offre-a-qui.fr/pere-noel-secret-famille/">Père Noël secret en famille</a> évite que tout le monde achète la même chose : chacun n'a qu'un cadeau à trouver, et les adultes peuvent se cotiser pour le bébé.</p>
+<h2>Notre avis</h2>
+<p>Si tu ne dois retenir qu'une idée : un chariot de marche stable ou un beau livre cartonné, selon ton budget. Les deux servent tout de suite et pendant des mois. Pour les autres idées par âge, regarde aussi nos <a href="{R}meilleurs-cadeaux-premier-noel-bebe/">meilleurs cadeaux pour le premier Noël de bébé</a>, et si un deuxième bébé arrive bientôt dans la famille, notre <a href="{R}checklist/">checklist de naissance</a>.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.economie.gouv.fr/particuliers/choix-conseil-achat-jouets-securite-enfants" target="_blank" rel="noopener">Bercy infos, Nos conseils pour choisir les jouets de vos enfants en toute sécurité</a>, <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">RappelConso</a> (vérifié le 1er décembre 2026)</p>
+""",
+  faq=[("Quel cadeau offrir pour les 1 an d'un bébé ?", "Un jouet qui accompagne ses premiers pas ou ses manipulations : chariot de marche, boîte à formes, cubes ou livre cartonné. Ce sont des cadeaux simples qui servent tout de suite et pendant plusieurs mois."),
+       ("Quel cadeau pour 1 an à moins de 20 € ?", "Un livre cartonné à toucher, des gobelets à empiler, une balle souple ou un jouet de bain. Vérifie que le jouet porte le marquage CE et ne mentionne pas « ne convient pas aux enfants de moins de 36 mois »."),
+       ("Faut-il offrir un jouet marqué 3 ans à un bébé de 1 an ?", "Non. Selon les conseils du ministère de l'Économie, la mention « ne convient pas aux enfants de moins de 36 mois » signale un jouet inadapté aux tout-petits, souvent à cause de petites pièces. Garde-le pour plus tard."),
+       ("Quel cadeau souvenir pour un premier anniversaire ?", "Un kit d'empreinte de main ou de pied, un livre de naissance à remplir ou une boîte à souvenirs. Ces cadeaux plaisent aux parents et se gardent des années, sans encombrer la chambre de jouets.")],
+  short="Cadeau 1 an bébé")
