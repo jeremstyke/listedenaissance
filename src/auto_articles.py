@@ -2240,3 +2240,65 @@ g("cadeau-1-an-bebe/",
        ("Faut-il offrir un jouet marqué 3 ans à un bébé de 1 an ?", "Non. Selon les conseils du ministère de l'Économie, la mention « ne convient pas aux enfants de moins de 36 mois » signale un jouet inadapté aux tout-petits, souvent à cause de petites pièces. Garde-le pour plus tard."),
        ("Quel cadeau souvenir pour un premier anniversaire ?", "Un kit d'empreinte de main ou de pied, un livre de naissance à remplir ou une boîte à souvenirs. Ces cadeaux plaisent aux parents et se gardent des années, sans encombrer la chambre de jouets.")],
   short="Cadeau 1 an bébé")
+
+AUTO_META['siege-auto-pivotant-ou-pas/'] = ('🚗', 'ciel')
+g("siege-auto-pivotant-ou-pas/",
+  "Siège auto pivotant ou pas : vaut-il le coup pour bébé ?",
+  "Siège auto pivotant ou pas : faut-il le mettre sur sa liste de naissance ?",
+  "Siège auto pivotant ou classique ? Avantages, limites, voitures concernées et conseils pour savoir s'il mérite une place sur ta liste de naissance.",
+  """
+<p><strong>En bref</strong> : un siège auto pivotant tourne vers la portière pour installer bébé sans te contorsionner. Il ne protège pas mieux qu'un bon siège fixe de même norme, mais il change la vie si tu sors bébé de la voiture plusieurs fois par jour, si tu as mal au dos ou une voiture à 3 portes. Comme il coûte plus cher, c'est un cadeau idéal à mettre sur une liste de naissance, à partager entre plusieurs proches.</p>
+<p>Tu hésites entre un <strong>siège auto pivotant ou pas</strong> ? C'est l'une des questions les plus fréquentes quand on prépare la liste de naissance, parce que le siège auto est un achat obligatoire et parmi les plus chers. Voici ce qu'il apporte vraiment, ce qu'il ne fait pas, et pour qui il vaut la dépense.</p>
+{CTA}
+<h2>Siège pivotant ou fixe : le tableau pour décider</h2>
+<table>
+<thead><tr><th>Critère</th><th>Siège pivotant 360°</th><th>Siège fixe</th></tr></thead>
+<tbody>
+<tr><td>Installer et sortir bébé</td><td>Très facile : le siège se tourne vers la portière</td><td>Il faut se pencher dans l'habitacle</td></tr>
+<tr><td>Passage dos à la route vers face à la route</td><td>En tournant le siège, sans le réinstaller</td><td>Souvent une réinstallation complète</td></tr>
+<tr><td>Sécurité</td><td>Identique à norme égale (R129 i-Size)</td><td>Identique à norme égale (R129 i-Size)</td></tr>
+<tr><td>Poids et encombrement</td><td>Plus lourd et plus large, souvent plus de 10 kg</td><td>Plus léger, plus facile à changer de voiture</td></tr>
+<tr><td>Prix</td><td>Plus élevé</td><td>Plus accessible</td></tr>
+<tr><td>Fixation</td><td>Presque toujours Isofix avec jambe de force</td><td>Isofix ou ceinture selon les modèles</td></tr>
+</tbody>
+</table>
+<p><a href="{AMZ:siege auto pivotant 360 i-size isofix}" rel="sponsored nofollow noopener" target="_blank">Voir les sièges auto pivotants i-Size</a></p>
+<h2>Ce que le siège pivotant change au quotidien</h2>
+<p>Le vrai avantage, c'est ton dos. Un bébé de quelques mois se met dans un siège dos à la route, au fond de la banquette, et il faut le glisser sous le harnais en se penchant de travers. Avec un siège pivotant, tu tournes l'assise vers la portière d'une main, tu poses bébé face à toi, tu attaches le harnais tranquillement, puis tu ramènes le siège dans le sens de la route jusqu'au clic de verrouillage.</p>
+<p>Ça compte surtout dans quelques situations :</p>
+<ul>
+<li><strong>Tu sors bébé souvent</strong> : crèche, nounou, courses, plusieurs trajets par jour.</li>
+<li><strong>Tu as mal au dos</strong>, ou tu sors d'une césarienne et tu dois éviter de porter en torsion.</li>
+<li><strong>Ta voiture est petite ou à 3 portes</strong> : l'accès à la banquette arrière est étroit.</li>
+<li><strong>Tu gares souvent dans la rue</strong>, avec peu de place pour ouvrir grand la portière.</li>
+</ul>
+<h2>Ce qu'il ne fait pas : la sécurité reste la même</h2>
+<p>Un siège pivotant n'est pas plus sûr qu'un siège fixe. Ce qui compte pour la sécurité, c'est la norme <strong>R129, dite i-Size</strong>, une bonne installation et le sens de la route. Avec cette norme, bébé voyage <strong>dos à la route obligatoirement jusqu'à 15 mois au moins</strong> (environ 76 cm), et les fabricants recommandent de garder cette position le plus longtemps possible, souvent jusqu'à 4 ans pour les sièges qui le permettent.</p>
+<p>Le siège pivotant aide justement à respecter cette règle : comme il est facile d'installer un enfant dos à la route, on est moins tenté de le retourner trop tôt. C'est un argument indirect, mais réel.</p>
+<p>Pour bien comparer les normes, les groupes et les tailles, lis aussi notre guide <a href="{R}comment-choisir-son-siege-auto-bebe/">comment choisir son siège auto bébé</a>.</p>
+<h2>Vérifier la compatibilité avec ta voiture</h2>
+<p>C'est le point à ne pas oublier. La plupart des sièges pivotants s'installent en <strong>Isofix</strong> avec une <strong>jambe de force</strong> qui s'appuie au plancher. Avant d'acheter, vérifie :</p>
+<ul>
+<li>que ta voiture a des points Isofix à la place prévue ;</li>
+<li>que le plancher ne cache pas un coffre de rangement sous la jambe de force (fréquent sur certains monospaces) ;</li>
+<li>la liste de compatibilité véhicules publiée par le fabricant du siège, modèle par modèle ;</li>
+<li>la place disponible quand le siège est dos à la route : il prend plus de profondeur et peut gêner le passager avant.</li>
+</ul>
+<p>Si tu changes souvent le siège de voiture (deux voitures, grands-parents), un siège pivotant lourd devient vite pénible. Dans ce cas, une seconde base ou un siège fixe plus léger pour la deuxième voiture est plus pratique.</p>
+<h2>Cosy puis pivotant, ou pivotant dès la naissance ?</h2>
+<p>Deux façons de faire :</p>
+<ul>
+<li><strong>Cosy les premiers mois, puis siège pivotant</strong> : le cosy se porte à la main et se clipse souvent sur la poussette, pratique pour ne pas réveiller bébé. Le siège pivotant prend le relais vers 9 à 15 mois.</li>
+<li><strong>Siège pivotant dès la naissance</strong> : beaucoup de modèles acceptent un nouveau-né avec un réducteur, de 40 cm à 105 cm environ. Un seul achat jusqu'à 4 ans, mais on ne transporte pas bébé endormi hors de la voiture.</li>
+</ul>
+<p><a href="{AMZ:cosy bebe i-size base isofix}" rel="sponsored nofollow noopener" target="_blank">Voir les cosy i-Size avec base Isofix</a> · <a href="{AMZ:siege auto pivotant naissance 4 ans}" rel="sponsored nofollow noopener" target="_blank">Voir les pivotants de la naissance à 4 ans</a></p>
+<h2>Faut-il le mettre sur sa liste de naissance ?</h2>
+<p><strong>Notre conseil : oui, si l'une des situations plus haut te ressemble.</strong> Le siège pivotant est cher pour une seule personne, mais parfait en cadeau commun : grands-parents, parrain et marraine ou collègues peuvent se partager la somme. Sur une liste en ligne, indique le modèle précis pour éviter les doublons, et choisis un siège neuf : un siège auto d'occasion dont on ignore l'historique (choc, accident) est à éviter.</p>
+<p>Pour le reste de l'équipement voiture et sortie, retrouve notre <a href="{R}checklist/">checklist de naissance</a>, et si tu prépares ta liste sur Amazon, notre guide <a href="{R}liste-de-naissance-amazon/">liste de naissance Amazon</a> explique comment la créer et la partager.</p>
+<p class="sources"><strong>Sources</strong> : fiches techniques des fabricants Cybex (gamme Sirona i-Size) et Joie (i-Pivot 360), qui rappellent l'obligation du dos à la route jusqu'à 15 mois selon la norme UN R129 (vérifié le 3 décembre 2026).</p>
+""",
+  faq=[("Un siège auto pivotant est-il plus sûr ?", "Non, à norme égale (R129 i-Size) un siège pivotant protège autant qu'un siège fixe. Son intérêt est le confort d'installation, qui aide aussi à garder bébé dos à la route plus longtemps."),
+       ("Jusqu'à quel âge bébé doit-il être dos à la route ?", "Avec la norme R129 i-Size, au moins jusqu'à 15 mois (environ 76 cm). Les fabricants conseillent de prolonger le plus longtemps possible, souvent jusqu'à 4 ans avec les sièges qui le permettent."),
+       ("Un siège pivotant va-t-il dans toutes les voitures ?", "Pas toujours. Il faut des points Isofix et un plancher compatible avec la jambe de force. Vérifie la liste de compatibilité véhicules du fabricant avant d'acheter."),
+       ("Faut-il mettre un siège auto pivotant sur sa liste de naissance ?", "Oui si tu sors souvent bébé de la voiture, si tu as mal au dos ou une petite voiture. Comme il coûte cher, c'est un bon cadeau commun à partager entre plusieurs proches.")],
+  short="Siège auto pivotant ou pas")
