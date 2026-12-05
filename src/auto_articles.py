@@ -2245,7 +2245,7 @@ AUTO_META['siege-auto-pivotant-ou-pas/'] = ('🚗', 'ciel')
 g("siege-auto-pivotant-ou-pas/",
   "Siège auto pivotant ou pas : vaut-il le coup pour bébé ?",
   "Siège auto pivotant ou pas : faut-il le mettre sur sa liste de naissance ?",
-  "Siège auto pivotant ou classique ? Avantages, limites, voitures concernées et conseils pour savoir s'il mérite une place sur ta liste de naissance.",
+  "Siège auto pivotant ou classique ? Avantages, limites, voitures concernées et conseils pour savoir s'il mérite vraiment une place sur ta liste de naissance.",
   """
 <p><strong>En bref</strong> : un siège auto pivotant tourne vers la portière pour installer bébé sans te contorsionner. Il ne protège pas mieux qu'un bon siège fixe de même norme, mais il change la vie si tu sors bébé de la voiture plusieurs fois par jour, si tu as mal au dos ou une voiture à 3 portes. Comme il coûte plus cher, c'est un cadeau idéal à mettre sur une liste de naissance, à partager entre plusieurs proches.</p>
 <p>Tu hésites entre un <strong>siège auto pivotant ou pas</strong> ? C'est l'une des questions les plus fréquentes quand on prépare la liste de naissance, parce que le siège auto est un achat obligatoire et parmi les plus chers. Voici ce qu'il apporte vraiment, ce qu'il ne fait pas, et pour qui il vaut la dépense.</p>
