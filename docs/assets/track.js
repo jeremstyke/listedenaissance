@@ -22,5 +22,3 @@
   }, true);
 })();
 
-// Encarto : encarts sponsorisés dans les articles (https://encartoads.com/)
-(function(){try{var s=document.createElement('script');s.src='https://encartoads.com/e.js';s.async=true;document.head.appendChild(s);}catch(e){}})();

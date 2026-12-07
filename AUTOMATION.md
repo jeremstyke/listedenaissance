@@ -1,3 +1,5 @@
+RÉOUVERTURE DU 7 DÉC 2026 (Jeremy, 12h52, PRIORITAIRE sur tout ce qui suit) : Ma liste bébé avait été fermé le matin du 7 déc puis rouvert. Vieillir chez soi, Ma liste mariage, Hoplien, Adresse temporaire et Encarto sont FERMÉS : aucun lien vers eux (même si une règle plus bas dit le contraire), aucun script Encarto. Sites frères ouverts : Les oiseaux du jardin et Qui offre à qui (pied de page ; dans le texte, au plus 1 lien quand c'est vraiment utile). Rythme : 1 page par jour du lundi au samedi, faite par la tâche de publication de 9h30 (procédure ci-dessous), le dimanche contrôles. Jamais de lien hoplien.fr.
+
 # Article automatique tous les 2 jours
 
 1. Prendre le premier sujet non coché dans `src/sujets.md`.
