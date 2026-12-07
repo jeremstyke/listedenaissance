@@ -1,5 +1,3 @@
-EN PAUSE (7 déc 2026, 14h, Jeremy) : aucune nouvelle page, site laissé en ligne tel quel. Voir RECENTRAGE SUR 3 SITES dans jeremstyke.github.io/.work/PUBLICATION.md.
-
 RÉOUVERTURE DU 7 DÉC 2026 (Jeremy, 12h52, PRIORITAIRE sur tout ce qui suit) : Ma liste bébé avait été fermé le matin du 7 déc puis rouvert. Hoplien, Adresse temporaire, Encarto et CVLibre sont FERMÉS : aucun lien vers eux, aucun script Encarto. Sites frères ouverts (tous rouverts le 7 déc) : Ma liste mariage, Vieillir chez soi, Les oiseaux du jardin et Qui offre à qui (pied de page ; dans le texte, au plus 1 lien quand c'est vraiment utile). Rythme : 1 page par jour du lundi au samedi, faite par la tâche de publication de 9h30 (procédure ci-dessous), le dimanche contrôles. Jamais de lien hoplien.fr.
 
 # Article automatique tous les 2 jours
