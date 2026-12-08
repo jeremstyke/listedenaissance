@@ -2302,3 +2302,59 @@ g("siege-auto-pivotant-ou-pas/",
        ("Un siège pivotant va-t-il dans toutes les voitures ?", "Pas toujours. Il faut des points Isofix et un plancher compatible avec la jambe de force. Vérifie la liste de compatibilité véhicules du fabricant avant d'acheter."),
        ("Faut-il mettre un siège auto pivotant sur sa liste de naissance ?", "Oui si tu sors souvent bébé de la voiture, si tu as mal au dos ou une petite voiture. Comme il coûte cher, c'est un bon cadeau commun à partager entre plusieurs proches.")],
   short="Siège auto pivotant ou pas")
+
+AUTO_META['cadeau-maman-apres-accouchement/'] = ('💐', 'peche')
+g("cadeau-maman-apres-accouchement/",
+  "Cadeau pour maman après l'accouchement : idées qui aident",
+  "Cadeau pour une maman après l'accouchement : des idées pour elle, pas pour le bébé",
+  "Quel cadeau offrir à une maman après l'accouchement ? Idées de confort, de repos et d'allaitement, cadeaux en temps, budgets et erreurs à éviter.",
+  """
+<p><strong>En bref</strong> : après l'accouchement, la maman reçoit des dizaines de bodies et de peluches, mais presque rien pour elle. Le cadeau qui fait le plus plaisir est celui qui l'aide à se reposer, à manger correctement et à souffler : un repas livré, une tenue confortable, un coussin d'allaitement si elle allaite, ou quelques heures de ton temps. Garde les gros cadeaux pour bébé sur sa liste de naissance, et pense à elle à part.</p>
+<p>Les premières semaines avec un nouveau-né sont belles et épuisantes. Nuits hachées, corps qui récupère, visites qui s'enchaînent. Si tu veux faire plaisir à une jeune maman (ta sœur, ta fille, ton amie, ta compagne), pose-toi une seule question : qu'est-ce qui va lui rendre la vie plus simple cette semaine ? Voici nos idées, classées par besoin, avec ce qu'on te déconseille.</p>
+{CTA}
+<h2>Les idées en un coup d'œil</h2>
+<table><thead><tr><th>Besoin</th><th>Idée de cadeau</th><th>Budget</th><th>Pour qui</th></tr></thead><tbody>
+<tr><td>Manger</td><td>Plats maison congelés, repas livrés</td><td>Petit à moyen</td><td>Tout le monde</td></tr>
+<tr><td>Confort</td><td>Pyjama ou peignoir doux, chaussons</td><td>Petit</td><td>Amie, sœur, collègue</td></tr>
+<tr><td>Allaitement</td><td>Coussin d'allaitement, gourde, brassière</td><td>Petit à moyen</td><td>Si elle allaite (demande-le)</td></tr>
+<tr><td>Repos</td><td>Masque de nuit, bouillotte, coffret de tisanes</td><td>Petit</td><td>Tout le monde</td></tr>
+<tr><td>Temps</td><td>Ménage, linge, garde des aînés</td><td>Gratuit</td><td>Famille proche</td></tr>
+<tr><td>Se faire du bien</td><td>Bon pour un soin ou un massage, à utiliser plus tard</td><td>Moyen</td><td>Cadeau commun</td></tr>
+</tbody></table>
+<h2>Le plus apprécié : de quoi manger</h2>
+<p>C'est le cadeau dont les jeunes parents parlent le plus après coup. Quand on a un bébé dans les bras toute la journée, cuisiner passe en dernier. Prépare deux ou trois plats complets en portions individuelles, étiquetés avec la date, prêts à réchauffer. Soupes, gratins, plats mijotés se congèlent bien. Si tu habites loin, un repas livré ou une carte cadeau de livraison fait le même effet.</p>
+<p>Un conseil : ne reste pas dîner. Dépose, range au congélateur et repars, sauf si on te retient.</p>
+<p><a href="{AMZ:boite conservation verre congelation lot}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes de conservation en verre</a></p>
+<h2>Du confort pour les premières semaines</h2>
+<p>Pendant le post-partum, beaucoup de mamans vivent en tenue d'intérieur. Un pyjama boutonné devant (pratique pour allaiter, et pour la peau à peau), un peignoir doux ou de bonnes chaussettes chaudes servent tous les jours. Prends une taille au-dessus de sa taille habituelle : le corps change après l'accouchement, et un vêtement trop ajusté finit au placard.</p>
+<p><a href="{AMZ:pyjama allaitement boutonne femme}" rel="sponsored nofollow noopener" target="_blank">Voir les pyjamas d'allaitement</a></p>
+<h2>Si elle allaite : demande avant d'acheter</h2>
+<p>Tout le monde n'allaite pas, et ce n'est pas à toi d'en juger. Pose la question simplement. Si elle allaite, un coussin d'allaitement, une grande gourde à garder à portée de main ou des brassières confortables sont utiles. Pour le matériel plus technique (tire-lait, coussinets, crèmes), laisse-la choisir : la sage-femme ou la consultante en lactation la conseille mieux que n'importe quel cadeau. Notre page sur la <a href="{R}liste-de-naissance-allaitement/">liste de naissance spéciale allaitement</a> détaille ce qui sert vraiment.</p>
+<p><a href="{AMZ:coussin allaitement grossesse}" rel="sponsored nofollow noopener" target="_blank">Voir les coussins d'allaitement</a></p>
+<h2>Du repos, même en morceaux</h2>
+<p>Les nuits complètes ne reviennent pas tout de suite. Ce qui aide, ce sont les petites siestes : un masque de nuit opaque, des bouchons d'oreilles si un proche prend le relais, une bouillotte, une jolie tasse avec un coffret de tisanes. Rien de cher, mais un message clair : « prends soin de toi ».</p>
+<p><a href="{AMZ:masque de nuit soie}" rel="sponsored nofollow noopener" target="_blank">Voir les masques de nuit</a></p>
+<h2>Le cadeau qui ne coûte rien : ton temps</h2>
+<p>Pour la famille proche, c'est souvent le plus beau cadeau. Propose quelque chose de précis, sinon la maman n'osera pas demander :</p>
+<ul>
+<li>« Je passe jeudi faire une lessive et passer l'aspirateur. »</li>
+<li>« Je prends ton aîné mercredi après-midi. »</li>
+<li>« Je garde le bébé deux heures samedi pour que tu dormes ou que tu prennes une vraie douche. »</li>
+</ul>
+<p>Tu peux même en faire un carnet de bons à utiliser quand elle veut. Glisse-le dans une carte, il fera plus d'effet qu'un objet.</p>
+<h2>Un cadeau à plusieurs pour se faire plaisir plus tard</h2>
+<p>Un bon pour un massage, un soin, une séance chez le coiffeur ou une sortie, à utiliser dans quelques mois, rappelle à la maman qu'elle existe aussi pour elle-même. Comme ce type de cadeau coûte plus cher, c'est une bonne idée de cadeau commun entre amies ou collègues. Pour vous organiser à plusieurs et savoir qui offre quoi sans doublon, <a href="https://qui-offre-a-qui.fr/">Qui offre à qui</a> fait le tirage et la répartition gratuitement. Si le bon concerne un soin du corps, choisis une date d'utilisation lointaine : la maman verra avec sa sage-femme ou son médecin quand reprendre.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Un vêtement « pour retrouver la ligne »</strong> ou tout ce qui parle de son poids. Même avec humour, c'est maladroit.</li>
+<li><strong>Un parfum fort ou des bougies parfumées</strong> : un nouveau-né n'en a pas besoin et certaines mamans deviennent sensibles aux odeurs.</li>
+<li><strong>Encore un body en taille naissance</strong> : bébé en aura trop et le dépassera en quelques semaines. Si tu tiens à gâter bébé, regarde sa liste de naissance ou notre sélection d'<a href="{R}idees-cadeau-de-naissance/">idées de cadeau de naissance</a>.</li>
+<li><strong>Une visite surprise avec le cadeau</strong> : préviens toujours avant de passer.</li>
+</ul>
+<p>Si la maman a préparé une liste, jette un œil à notre <a href="{R}checklist/">checklist de naissance</a> pour voir ce qui manque souvent : parfois, la liste oublie justement la maman. Et si le cadeau arrive avant la naissance, notre guide du <a href="{R}cadeau-future-maman/">cadeau pour une future maman</a> te donne d'autres pistes.</p>
+""",
+  faq=[("Quel cadeau offrir à une maman qui vient d'accoucher ?", "Un cadeau pour elle plutôt que pour le bébé : des plats tout prêts, une tenue confortable, de quoi se reposer, ou du temps (ménage, garde des aînés). C'est ce dont les jeunes mamans manquent le plus dans les premières semaines."),
+       ("Quand offrir un cadeau après l'accouchement ?", "Dans les premières semaines, mais sans s'imposer : envoie un message avant de passer, ou fais livrer. Un bon cadeau peut aussi arriver un mois après, quand les visites se sont calmées."),
+       ("Faut-il offrir un cadeau à la maman en plus du cadeau de naissance ?", "Ce n'est pas obligatoire, mais c'est très apprécié. Un petit geste pour la maman, même modeste, compte souvent plus que le énième vêtement de bébé."),
+       ("Quel cadeau à plusieurs pour une jeune maman ?", "Un bon pour un massage, un soin ou une sortie à utiliser plus tard, ou une série de repas livrés. Le montant partagé entre amies ou collègues permet un vrai cadeau sans grosse dépense pour chacune.")],
+  short="Cadeau maman après accouchement")
