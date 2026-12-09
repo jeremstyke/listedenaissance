@@ -2358,3 +2358,54 @@ g("cadeau-maman-apres-accouchement/",
        ("Faut-il offrir un cadeau à la maman en plus du cadeau de naissance ?", "Ce n'est pas obligatoire, mais c'est très apprécié. Un petit geste pour la maman, même modeste, compte souvent plus que le énième vêtement de bébé."),
        ("Quel cadeau à plusieurs pour une jeune maman ?", "Un bon pour un massage, un soin ou une sortie à utiliser plus tard, ou une série de repas livrés. Le montant partagé entre amies ou collègues permet un vrai cadeau sans grosse dépense pour chacune.")],
   short="Cadeau maman après accouchement")
+
+AUTO_META['cadeau-naissance-grands-parents/'] = ('👵', 'peche')
+g("cadeau-naissance-grands-parents/",
+  "Cadeau de naissance des grands-parents : idées utiles",
+  "Cadeau de naissance des grands-parents : gros cadeaux utiles et souvenirs",
+  "Quel cadeau de naissance offrir quand on devient grand-parent ? Gros équipement, livret d'épargne, souvenirs, matériel chez soi : idées et erreurs à éviter.",
+  """
+<p><strong>En bref</strong> : quand on devient grand-parent, on offre souvent le cadeau le plus important de la liste : la poussette, le lit, le siège auto. C'est le meilleur choix si tu en parles d'abord avec les parents. Sinon, trois autres idées marchent très bien : un souvenir qui traversera les années, un livret d'épargne alimenté dès la naissance, ou le matériel pour accueillir bébé chez toi.</p>
+<p>Devenir grand-parent, c'est une joie immense, et l'envie de gâter tout de suite. Mais les jeunes parents ont souvent déjà une idée très précise de ce qu'ils veulent, surtout pour le gros matériel. Le plus beau cadeau, c'est celui qui leur sert vraiment et qui leur évite une grosse dépense. Voici nos idées, classées par type, avec les pièges à éviter.</p>
+{CTA}
+<h2>Les idées en un coup d'œil</h2>
+<table><thead><tr><th>Type de cadeau</th><th>Exemples</th><th>Budget</th><th>À vérifier avant</th></tr></thead><tbody>
+<tr><td>Gros équipement</td><td>Poussette, lit, siège auto, chaise haute</td><td>Élevé</td><td>Le modèle choisi par les parents</td></tr>
+<tr><td>Épargne</td><td>Versement sur un livret au nom de l'enfant</td><td>Libre</td><td>Qui ouvre le livret (les parents)</td></tr>
+<tr><td>Souvenir</td><td>Gourmette, boîte à souvenirs, livre de naissance</td><td>Petit à moyen</td><td>La gravure (prénom et date exacts)</td></tr>
+<tr><td>Chez les grands-parents</td><td>Lit parapluie, chaise de table, transat</td><td>Moyen</td><td>La place chez toi</td></tr>
+<tr><td>Temps</td><td>Garde, repas, aide les premières semaines</td><td>Gratuit</td><td>Le rythme que veulent les parents</td></tr>
+</tbody></table>
+<h2>Le gros cadeau de la liste</h2>
+<p>C'est souvent le rôle des grands-parents, et les parents l'attendent parfois sans oser le demander. La poussette, le lit à barreaux ou le siège auto coûtent cher, et ce sont des achats très personnels : poids, encombrement, coffre de la voiture, escaliers de l'immeuble. Ne choisis jamais le modèle à leur place. Demande-leur directement : « on aimerait vous offrir un gros cadeau, qu'est-ce qui vous aiderait le plus ? ». S'ils ont fait une liste, c'est encore plus simple, il suffit de réserver l'article. Notre guide <a href="{R}ou-faire-sa-liste-de-naissance/">où faire sa liste de naissance</a> explique comment fonctionnent les différentes listes.</p>
+<p>Pour t'y retrouver, nos comparatifs détaillent les critères : <a href="{R}meilleure-poussette/">poussettes</a>, <a href="{R}meilleur-lit-bebe/">lits bébé</a> et <a href="{R}meilleur-siege-auto-bebe/">sièges auto</a>.</p>
+<p><a href="{AMZ:poussette bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les poussettes</a></p>
+<p><a href="{AMZ:lit bebe evolutif}" rel="sponsored nofollow noopener" target="_blank">Voir les lits bébé évolutifs</a></p>
+<p>Pour le siège auto, mieux vaut un modèle neuf plutôt que d'occasion : on ne connaît pas l'histoire d'un siège déjà utilisé, et un choc peut l'avoir abîmé sans que ça se voie.</p>
+<h2>Un livret d'épargne pour plus tard</h2>
+<p>Beaucoup de grands-parents aiment mettre de côté pour les études ou le permis. Le plus courant est le Livret A au nom de l'enfant. Selon service-public.fr, un livret A est personnel : il est au nom de l'enfant, pas au tien, et son plafond est de 22 950 €. Les retraits ne sont pas possibles avant 16 ans, et ils demandent ensuite l'accord du représentant légal, qui peut s'y opposer jusqu'à la majorité.</p>
+<p>En pratique, ce sont les parents qui ouvrent le livret à la banque. Toi, tu peux faire un premier versement à la naissance, puis un petit virement à chaque anniversaire. Parle-en avec eux avant, pour savoir où il est ouvert. Ce cadeau ne se voit pas le jour J : accompagne-le d'une jolie carte qui explique ton geste, que l'enfant pourra lire plus tard. Pour toute question sur la fiscalité d'un don d'argent important, demande conseil à ta banque ou à un notaire.</p>
+<h2>Un souvenir qui restera</h2>
+<p>Certains cadeaux ne servent à rien sur le moment et deviennent précieux avec les années. Une gourmette gravée au prénom, une boîte à souvenirs pour garder le bracelet de maternité et la première mèche de cheveux, un livre de naissance à remplir avec les parents, ou un arbre généalogique illustré à compléter avec la famille.</p>
+<p><a href="{AMZ:boite a souvenirs naissance bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes à souvenirs</a></p>
+<p><a href="{AMZ:livre de naissance album bebe a remplir}" rel="sponsored nofollow noopener" target="_blank">Voir les albums de naissance à remplir</a></p>
+<p>Pour la gourmette ou un bijou gravé, vérifie l'orthographe exacte du prénom et la date auprès des parents avant de commander. Et attention aux petits objets : un bijou ne se porte pas sans surveillance chez un tout petit, demande l'avis des parents.</p>
+<h2>Le matériel pour accueillir bébé chez toi</h2>
+<p>C'est l'idée que beaucoup oublient, et qui rend service à tout le monde. Si tu gardes ton petit-enfant de temps en temps, un lit parapluie et quelques affaires à demeure évitent aux parents de tout transporter. Ce matériel reste chez toi, il ne fait donc pas doublon avec la liste. Notre page <a href="{R}materiel-bebe-chez-les-grands-parents/">matériel bébé chez les grands-parents</a> fait la liste complète.</p>
+<p><a href="{AMZ:lit parapluie bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les lits parapluie</a></p>
+<p><a href="{AMZ:rehausseur chaise bebe nomade}" rel="sponsored nofollow noopener" target="_blank">Voir les rehausseurs de chaise</a></p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Acheter le gros matériel sans demander.</strong> Une poussette ne se rend pas toujours facilement, et les parents n'osent pas dire qu'elle ne leur convient pas.</li>
+<li><strong>Doubler la liste.</strong> Vérifie ce qui est déjà réservé avant d'acheter.</li>
+<li><strong>Offrir des vêtements trop petits.</strong> Les bébés grandissent très vite : prends plutôt du 6 ou 12 mois.</li>
+<li><strong>Imposer ses habitudes.</strong> Le matériel et les recommandations ont changé depuis ta propre expérience de parent : le pédiatre et la sage-femme restent les références pour le couchage et la sécurité.</li>
+</ul>
+<p>Pour un repère sur ce qui est vraiment utile les premiers mois, notre <a href="{R}checklist/">checklist de naissance</a> sert aussi aux grands-parents. Et si toute la famille se cotise pour un gros cadeau, ou pour organiser les cadeaux de fin d'année ensemble, le site <a href="https://qui-offre-a-qui.fr/">Qui offre à qui</a> aide à se répartir qui offre quoi.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2365" target="_blank" rel="noopener">Service-Public, Livret A</a> (vérifié le 9 décembre 2026)</p>
+""",
+  faq=[("Quel cadeau de naissance offrir quand on est grand-parent ?", "Le plus utile est souvent un gros équipement choisi avec les parents (poussette, lit, siège auto). Un versement sur un livret d'épargne, un souvenir gravé ou le matériel pour garder bébé chez soi sont aussi de très bonnes idées."),
+       ("Les grands-parents peuvent-ils ouvrir un livret A pour leur petit-enfant ?", "Le livret A est personnel et au nom de l'enfant : en pratique, ce sont les parents qui l'ouvrent à la banque. Les grands-parents peuvent ensuite y faire des versements, dans la limite du plafond de 22 950 €."),
+       ("Faut-il offrir un cadeau aux parents en plus du bébé ?", "Ce n'est pas obligatoire. Du temps (repas, aide à la maison, garde des aînés) est souvent le cadeau le plus apprécié par les jeunes parents."),
+       ("Quand offrir le cadeau de naissance ?", "Le gros équipement s'offre plutôt avant la naissance, pour que les parents soient prêts. Le souvenir et le livret peuvent attendre la naissance ou le baptême.")],
+  short="Cadeau naissance grands-parents")

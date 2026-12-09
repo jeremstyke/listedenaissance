@@ -165,7 +165,7 @@ g("materiel-bebe-chez-les-grands-parents/",
   "Le matériel bébé à avoir chez les grands-parents",
   "Bébé va dormir chez papi et mamie ? Le matériel à prévoir chez les grands-parents pour éviter de tout transporter, et les règles de sécurité à leur rappeler.",
   """
-<p>Quand bébé va régulièrement chez ses grands-parents, transporter tout le matériel à chaque fois devient vite épuisant. Avoir un petit équipement sur place simplifie la vie de tout le monde. Et c'est souvent un cadeau que les grands-parents adorent faire.</p>
+<p>Quand bébé va régulièrement chez ses grands-parents, transporter tout le matériel à chaque fois devient vite épuisant. Avoir un petit équipement sur place simplifie la vie de tout le monde. Et c'est souvent un cadeau que les grands-parents adorent faire. Et si tu cherches aussi quoi offrir pour l'arrivée du bébé, voici nos idées de <a href="{R}cadeau-naissance-grands-parents/">cadeau de naissance des grands-parents</a>.</p>
 {CTA}
 <h2>L'essentiel à avoir sur place</h2>
 <table>

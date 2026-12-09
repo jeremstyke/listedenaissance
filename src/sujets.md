@@ -6,7 +6,7 @@
 - [x] cadeau-future-maman/ | cadeau pour une future maman | idées utiles pendant la grossesse, par budget, à éviter, lien vers la liste de naissance
 - [x] cadeau-1-an-bebe/ | cadeau 1 an bébé | idées par budget, jouets d'éveil adaptés à 12 mois, normes de sécurité, cadeaux souvenirs
 - [x] cadeau-maman-apres-accouchement/ | cadeau pour maman après accouchement | idées utiles pour la maman (confort, repos, allaitement), cadeaux à éviter, offrir du temps
-- [ ] cadeau-naissance-grands-parents/ | cadeau de naissance des grands-parents | gros cadeaux utiles, souvenirs, livret d'épargne (info générale)
+- [x] cadeau-naissance-grands-parents/ | cadeau de naissance des grands-parents | gros cadeaux utiles, souvenirs, livret d'épargne (info générale)
 - [ ] cadeau-parrain-marraine-naissance/ | cadeau de naissance parrain marraine | idées souvenirs et utiles, budget, cadeau symbolique
 - [ ] cadeau-grand-frere-grande-soeur-naissance/ | cadeau pour le grand frère à la naissance | idées par âge
 - [ ] cadeau-naissance-pas-cher/ | cadeau de naissance pas cher | idées utiles moins de 20 €
