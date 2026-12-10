@@ -74,7 +74,7 @@ NAV = [('checklist/', 'Checklist'), ('ou-faire-sa-liste-de-naissance/', 'Où fai
 FONTS = ('<link rel="preload" href="@R@assets/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>'
          '<link rel="preload" href="@R@assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>')
 
-AUTHOR_NAME = 'Jérémy Dacier-Jury'
+AUTHOR_NAME = 'La rédaction'
 AUTHOR_LD = {"@type": "Person", "name": AUTHOR_NAME, "url": BASE + '/a-propos/'}
 PUBLISHER_LD = {"@type": "Organization", "name": SITE, "url": BASE + '/', "logo": {"@type": "ImageObject", "url": BASE + '/assets/apple-touch-icon.png'}}
 
@@ -439,7 +439,7 @@ def build():
                 "inLanguage": "fr-FR", "datePublished": "2026-11-14", "dateModified": UPDATED.get(x['slug'], "2026-11-14"),
                 "author": AUTHOR_LD, "publisher": PUBLISHER_LD, "image": BASE + '/' + ogp, "mainEntityOfPage": BASE + '/' + x['slug']}]
         b = ('<header class="cover t-%s"><span class="cover-dots" aria-hidden="true"></span><div class="wrap cover-in"><span class="cover-e" aria-hidden="true">%s</span>'
-             '<div><h1>%s</h1><p class="cover-d">%s</p><p class="cover-m">%d min de lecture, mis à jour %s, par <a href="/a-propos/" rel="author">Jérémy</a></p></div></div></header>'
+             '<div><h1>%s</h1><p class="cover-d">%s</p><p class="cover-m">%d min de lecture, mis à jour %s, par <a href="/a-propos/" rel="author">la rédaction</a></p></div></div></header>'
              '<div class="wrap art-wrap"><article class="prose">%s%s%s%s</article></div>%s') % (
             t, e, esc(x['h1']), esc(x['desc']), mins, maj_txt(x['slug']), toc, body, CTA, fh, related(x['slug']))
         page(x['slug'], x['title'], x['desc'], b, schema=art + fs,
@@ -479,13 +479,13 @@ def build():
 
     # Pages légales
     ml = f'''<div class="wrap art-wrap"><article class="prose"><h1>Mentions légales</h1>
-<h2>Éditeur</h2><p>Jérémy Dacier-Jury, 9 passage des Tisserands, 38790 Charantonnay, France. Contact : <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
+<h2>Éditeur</h2><p>Particulier, site édité à titre non professionnel. Conformément à l'article 6, III, 2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), l'éditeur a choisi de rester anonyme : son identité a été communiquée à l'hébergeur. Contact : <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 <h2>Hébergement</h2><p>GitHub Pages, GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis.</p>
 <h2>Affiliation</h2><p>{DISCLOSURE} Les liens vers Amazon.fr sont des liens d'affiliation : si tu achètes après avoir cliqué, nous touchons une commission, sans surcoût pour toi. Le choix des articles reste indépendant.</p>
 <h2>Responsabilité</h2><p>Les conseils de ce site sont donnés à titre informatif. Ils ne remplacent pas l'avis d'un professionnel de santé (médecin, sage-femme, pédiatre). Les conditions des offres Amazon peuvent changer à tout moment.</p></article></div>'''
     page('a-propos/', 'À propos | ' + SITE, "Qui écrit " + SITE + ", d'où viennent nos conseils et comment le site est financé.", f'''<div class="wrap art-wrap"><article class="prose"><h1>À propos</h1>
-<p>Ma liste bébé aide les futurs parents à préparer l'arrivée de bébé : liste de naissance, checklist, guides d'achat et outils gratuits. Le site est édité par Jérémy Dacier-Jury.</p>
-<h2>Qui écrit</h2><p>Les guides sont rédigés et relus par Jérémy, avec l'aide d'outils de rédaction. Chaque page indique sa date de mise à jour.</p>
+<p>Ma liste bébé aide les futurs parents à préparer l'arrivée de bébé : liste de naissance, checklist, guides d'achat et outils gratuits. Le site est édité par un particulier.</p>
+<h2>Qui écrit</h2><p>Les guides sont rédigés et relus par l'éditeur du site, avec l'aide d'outils de rédaction. Chaque page indique sa date de mise à jour.</p>
 <h2>Notre méthode</h2><ul><li><strong>Des critères de choix expliqués</strong> pour chaque article : sécurité, normes, usage réel, entretien.</li>
 <li><strong>Pas de faux tests</strong> : nous ne testons pas tous les produits nous-mêmes. Les sélections s'appuient sur les fiches des fabricants, les normes et les avis d'utilisateurs.</li>
 <li><strong>Aucun prix inventé</strong> : les prix changent, nous renvoyons vers la fiche du produit.</li>

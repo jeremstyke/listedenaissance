@@ -20,7 +20,7 @@ Guides produits (« comment choisir ») : expliquer les critères de choix avec 
 Liens vers le site frère « Ma liste mariage » (décidé par Jeremy le 16 nov 2026) : quand c'est vraiment pertinent pour le lecteur, et seulement là, ajoute dans le texte 1 lien naturel vers une page de https://malistedemariage.fr/<slug>/ (liste des pages : les g("slug/" de src/content.py et src/auto_articles.py du dépôt jeremstyke/malistemariage). Exemples pertinents : couple qui se marie et attend un bébé, liste commune, cadeaux de naissance offerts par les invités du mariage. Jamais forcé, jamais plus d'un lien par page. Le bas de page ne renvoie plus que vers Ma liste mariage.
 
 ## SEO et liens entre sites (17 nov 2026)
-- Auteur : guides signés Jérémy Dacier-Jury (byline, schema Person, publisher Organization avec logo), page /a-propos/. Ne pas retirer.
+- Auteur : guides signés « La rédaction » (10 déc 2026 : Jeremy ne veut plus son nom ni son adresse sur ses sites), page /a-propos/.
 - Pied de page : liens vers les 3 autres sites (Vieillir chez soi, Les oiseaux du jardin, l'autre liste). Dans le texte : au maximum 1 lien vers un site frère par page, seulement quand c'est vraiment utile.
 - Chaque nouvelle page : meta description unique de 140 à 160 caractères, FAQ de 3 à 5 vraies questions, au moins 2 liens internes. Pas de faux tests ni de prix inventés.
 - Priorité aux requêtes longue traîne peu concurrencées : situations précises (jumeaux, prématuré, petit appartement, budget serré, 2e mariage, mariage à l'étranger...), questions concrètes (combien, quand, faut-il), plutôt que les grosses requêtes génériques tenues par les gros sites.
