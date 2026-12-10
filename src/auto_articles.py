@@ -2409,3 +2409,59 @@ g("cadeau-naissance-grands-parents/",
        ("Faut-il offrir un cadeau aux parents en plus du bébé ?", "Ce n'est pas obligatoire. Du temps (repas, aide à la maison, garde des aînés) est souvent le cadeau le plus apprécié par les jeunes parents."),
        ("Quand offrir le cadeau de naissance ?", "Le gros équipement s'offre plutôt avant la naissance, pour que les parents soient prêts. Le souvenir et le livret peuvent attendre la naissance ou le baptême.")],
   short="Cadeau naissance grands-parents")
+
+AUTO_META['cadeau-parrain-marraine-naissance/'] = ('🎁', 'miel')
+g("cadeau-parrain-marraine-naissance/",
+  "Cadeau de naissance du parrain ou de la marraine : idées",
+  "Cadeau de naissance de parrain ou marraine : idées souvenirs et utiles",
+  "Parrain ou marraine, quel cadeau de naissance offrir ? Souvenirs gravés, livres, épargne, cadeau utile ou symbolique : idées par budget et erreurs à éviter.",
+  """
+<p><strong>En bref</strong> : quand tu deviens parrain ou marraine, le cadeau de naissance a une petite mission en plus : marquer le lien que tu vas avoir avec l'enfant. Les idées qui marchent le mieux mélangent les deux : un souvenir qui restera (gravé, daté, à garder), et un vrai coup de main pour les parents (un article de la liste, un livre, un versement pour plus tard). Pas besoin d'un gros budget : c'est l'attention qui compte, et le fait de revenir chaque année.</p>
+<p>Être choisi comme parrain ou marraine, c'est une marque de confiance. Beaucoup se sentent alors obligés d'offrir quelque chose d'exceptionnel. En réalité, les parents apprécient surtout un cadeau qui a du sens et qui ne fait pas doublon avec la liste de naissance. Voici nos idées, classées par type, avec un repère de budget et les erreurs fréquentes.</p>
+{CTA}
+<h2>Les idées en un coup d'œil</h2>
+<table><thead><tr><th>Idée</th><th>Pourquoi elle plaît</th><th>Budget</th><th>À vérifier avant</th></tr></thead><tbody>
+<tr><td>Bijou ou objet gravé</td><td>Souvenir que l'enfant garde toute sa vie</td><td>Moyen</td><td>Orthographe du prénom, date de naissance</td></tr>
+<tr><td>Boîte à souvenirs</td><td>Garde le bracelet de maternité, la première mèche</td><td>Petit</td><td>Rien de spécial</td></tr>
+<tr><td>Livre dédicacé</td><td>Premier livre de sa bibliothèque, avec ton mot</td><td>Petit</td><td>Qu'il ne soit pas déjà sur la liste</td></tr>
+<tr><td>Article de la liste de naissance</td><td>Aide réelle pour les parents</td><td>Libre</td><td>Ce qui est déjà réservé</td></tr>
+<tr><td>Versement pour plus tard</td><td>Grandit avec l'enfant</td><td>Libre</td><td>Où les parents ont ouvert un livret</td></tr>
+<tr><td>Lettre à ouvrir à 18 ans</td><td>Le cadeau le plus personnel</td><td>Gratuit</td><td>Un endroit sûr pour la garder</td></tr>
+</tbody></table>
+<h2>Un souvenir gravé ou daté</h2>
+<p>C'est le grand classique du parrain et de la marraine, et ce n'est pas un hasard. Une gourmette, une médaille, une timbale ou un rond de serviette gravés au prénom traversent les années. L'enfant les retrouvera bien plus tard, et c'est souvent là qu'il comprendra qui les lui a offerts. Fais graver le prénom et la date de naissance, et vérifie l'orthographe exacte auprès des parents avant de commander : un prénom mal écrit sur un bijou, c'est un cadeau raté.</p>
+<p>Un conseil de prudence : un bijou se garde plutôt dans sa boîte les premières années. Les petits objets et les chaînettes ne se portent pas sans surveillance chez un tout-petit, et ce sont les parents qui décident.</p>
+<p><a href="{AMZ:gourmette bebe gravee prenom}" rel="sponsored nofollow noopener" target="_blank">Voir les gourmettes bébé à graver</a></p>
+<p><a href="{AMZ:timbale bebe gravee}" rel="sponsored nofollow noopener" target="_blank">Voir les timbales gravées</a></p>
+<h2>Une boîte ou un album pour les premiers souvenirs</h2>
+<p>Les parents gardent mille petites choses les premiers mois : le bracelet de la maternité, la première dent, une mèche de cheveux, l'échographie, les cartes reçues. Une jolie boîte à souvenirs leur donne un endroit pour tout ranger. Un album de naissance à remplir marche aussi très bien, surtout si tu y écris la première page toi-même : qui tu es, pourquoi tu es fier ou fière d'être son parrain ou sa marraine.</p>
+<p><a href="{AMZ:boite a souvenirs naissance bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les boîtes à souvenirs</a></p>
+<p><a href="{AMZ:livre de naissance album bebe a remplir}" rel="sponsored nofollow noopener" target="_blank">Voir les albums de naissance à remplir</a></p>
+<h2>Un premier livre, avec une dédicace</h2>
+<p>Un imagier cartonné ou un recueil de comptines, c'est un petit budget et un vrai rituel : tu peux offrir un livre à chaque anniversaire, et l'enfant se constituera une bibliothèque qui vient de toi. Écris une dédicace datée sur la première page. Pour choisir selon l'âge, notre sélection des <a href="{R}meilleurs-livres-bebe/">meilleurs livres pour bébé</a> donne des repères.</p>
+<p><a href="{AMZ:livre bebe cartonne eveil}" rel="sponsored nofollow noopener" target="_blank">Voir les livres cartonnés pour bébé</a></p>
+<h2>Un vrai coup de main : un article de la liste</h2>
+<p>C'est moins romantique, mais c'est souvent ce qui rend le plus service. Si les parents ont fait une liste de naissance, regarde ce qui n'est pas encore réservé et prends un article qui leur évite une dépense : une gigoteuse, un transat, un porte-bébé. Tu peux y ajouter un petit souvenir pour garder la touche personnelle. S'ils n'ont pas de liste, demande-leur simplement ce qui leur manque. Notre <a href="{R}checklist/">checklist de naissance</a> aide à voir ce qui est vraiment utile les premiers mois, et notre page <a href="{R}idees-cadeau-de-naissance/">idées de cadeau de naissance</a> donne d'autres pistes.</p>
+<p><a href="{AMZ:gigoteuse bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les gigoteuses</a></p>
+<p><a href="{AMZ:porte bebe physiologique}" rel="sponsored nofollow noopener" target="_blank">Voir les porte-bébés</a></p>
+<h2>Un geste pour plus tard</h2>
+<p>Beaucoup de parrains et marraines aiment mettre de côté pour les grandes étapes : permis, études, premier appartement. Le plus simple est de faire un versement sur un livret ouvert au nom de l'enfant. Ce sont les parents qui l'ouvrent à la banque : parle-leur avant, pour savoir où il se trouve. Tu peux ensuite verser un petit montant à chaque anniversaire. Ce cadeau ne se voit pas le jour de la naissance : accompagne-le d'une carte qui explique ton geste. Pour une somme importante, demande conseil à ta banque ou à un notaire sur les règles des dons.</p>
+<h2>Le cadeau symbolique : une lettre à ouvrir plus tard</h2>
+<p>C'est gratuit et c'est souvent le cadeau dont on se souvient le plus. Écris une lettre à ton filleul ou ta filleule, à ouvrir à 18 ans : ce que tu as ressenti à sa naissance, comment était le monde cette année-là, ce que tu lui souhaites. Glisse-y une photo de vous deux, un journal du jour, un ticket de concert. Mets le tout dans une enveloppe cachetée et confie-la aux parents, ou garde-la chez toi dans un endroit sûr.</p>
+<h2>Parrain civil ou religieux : est-ce que ça change le cadeau ?</h2>
+<p>Pas vraiment. Le parrainage religieux se fait lors du baptême, souvent quelques mois après la naissance, et le cadeau de baptême vient alors en plus. Le parrainage civil, aussi appelé baptême républicain, se célèbre dans certaines mairies. Selon service-public.fr, il n'est prévu par aucun texte et ne crée aucune obligation : c'est un engagement moral, et les mairies ne sont pas obligées de l'organiser. Dans les deux cas, le cadeau de naissance reste libre, et c'est surtout ta présence dans les années qui viennent qui compte.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Vouloir impressionner.</strong> Un cadeau très cher met parfois les parents mal à l'aise. Un petit souvenir bien pensé vaut mieux.</li>
+<li><strong>Doubler la liste.</strong> Vérifie ce qui est déjà réservé avant d'acheter un article utile.</li>
+<li><strong>Acheter des vêtements en taille naissance.</strong> Les bébés grandissent vite et en reçoivent beaucoup : prends plutôt du 6 ou 12 mois.</li>
+<li><strong>Oublier la suite.</strong> Le rôle de parrain ou de marraine se joue sur la durée : un petit mot ou un livre à chaque anniversaire compte plus qu'un gros cadeau unique.</li>
+</ul>
+<p>Si plusieurs parrains, marraines et membres de la famille veulent se cotiser pour un gros cadeau, ou organiser ensemble les cadeaux de Noël, le site <a href="https://qui-offre-a-qui.fr/">Qui offre à qui</a> aide à répartir qui offre quoi.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1507" target="_blank" rel="noopener">Service-Public, baptême civil</a> (vérifié le 10 décembre 2026)</p>
+""",
+  faq=[("Quel cadeau de naissance offrir quand on est parrain ou marraine ?", "Les idées les plus appréciées mêlent souvenir et utilité : un bijou ou une timbale gravés, une boîte à souvenirs, un premier livre dédicacé, ou un article de la liste de naissance accompagné d'un petit mot."),
+       ("Combien dépenser pour un cadeau de parrain ou de marraine ?", "Il n'y a pas de montant habituel ni obligatoire. Choisis un budget qui te va : un petit cadeau personnel et un geste à chaque anniversaire comptent plus qu'un gros cadeau unique."),
+       ("Le parrainage civil a-t-il une valeur juridique ?", "Non. Selon service-public.fr, le baptême civil n'est prévu par aucun texte et ne crée aucune obligation : c'est un engagement moral, et les mairies ne sont pas obligées de le célébrer."),
+       ("Faut-il offrir un cadeau à la naissance et au baptême ?", "C'est l'usage dans beaucoup de familles, mais rien ne l'impose. Tu peux offrir un petit cadeau utile à la naissance et garder le souvenir gravé pour le baptême.")],
+  short="Cadeau parrain marraine")
