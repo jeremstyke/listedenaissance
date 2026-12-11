@@ -2465,3 +2465,61 @@ g("cadeau-parrain-marraine-naissance/",
        ("Le parrainage civil a-t-il une valeur juridique ?", "Non. Selon service-public.fr, le baptême civil n'est prévu par aucun texte et ne crée aucune obligation : c'est un engagement moral, et les mairies ne sont pas obligées de le célébrer."),
        ("Faut-il offrir un cadeau à la naissance et au baptême ?", "C'est l'usage dans beaucoup de familles, mais rien ne l'impose. Tu peux offrir un petit cadeau utile à la naissance et garder le souvenir gravé pour le baptême.")],
   short="Cadeau parrain marraine")
+
+AUTO_META['cadeau-grand-frere-grande-soeur-naissance/'] = ('🧸', 'ciel')
+g("cadeau-grand-frere-grande-soeur-naissance/",
+  "Cadeau pour le grand frère ou la grande sœur à la naissance",
+  "Cadeau pour le grand frère ou la grande sœur à la naissance : idées par âge",
+  "Quel cadeau offrir au grand frère ou à la grande sœur quand bébé arrive ? Idées par âge, de 2 à 10 ans, cadeau de la part de bébé, livres et erreurs à éviter.",
+  """
+<p><strong>En bref</strong> : quand bébé arrive, l'aîné voit défiler les visites et les cadeaux... pour quelqu'un d'autre. Un petit cadeau rien qu'à lui l'aide à vivre ce changement. Le plus apprécié : un cadeau « de la part de bébé » offert à la maternité, un livre sur l'arrivée d'un petit frère ou d'une petite sœur, ou un objet qui lui donne un rôle de grand (son propre poupon, un appareil photo, un album). Adapte-le à son âge, et garde un petit stock pour les visiteurs qui n'apportent rien pour lui.</p>
+<p>Devenir grand frère ou grande sœur, c'est une vraie aventure, avec de la fierté, de la curiosité et parfois un peu de jalousie. Les parents le savent : l'arrivée du bébé bouscule tout le monde, et l'aîné en premier. Un cadeau ne règle pas tout, mais il envoie un message simple : « toi aussi, tu comptes, et tu as une place importante ». Voici nos idées, classées par âge, et quelques astuces pour bien l'offrir.</p>
+{CTA}
+<h2>Le cadeau « de la part de bébé »</h2>
+<p>C'est la tradition la plus répandue, et elle marche très bien chez les petits : quand l'aîné vient découvrir le bébé à la maternité, un paquet l'attend dans le berceau, offert « par » son petit frère ou sa petite sœur. Le premier contact se fait autour d'un moment joyeux. Choisis quelque chose qu'il a vraiment envie d'avoir, plutôt qu'un objet « utile ». Prépare-le avant le départ pour la maternité, et glisse-le dans la valise : notre <a href="{R}valise-maternite/">liste pour la valise de maternité</a> peut te servir de pense-bête.</p>
+<h2>Idées de cadeaux par âge</h2>
+<table>
+<thead><tr><th>Âge de l'aîné</th><th>Idées</th><th>Ce que ça lui apporte</th></tr></thead>
+<tbody>
+<tr><td>Moins de 3 ans</td><td>Poupon avec biberon, livre cartonné sur le bébé, doudou assorti à celui du bébé</td><td>Imiter les parents, se sentir concerné</td></tr>
+<tr><td>3 à 5 ans</td><td>Poupon et accessoires, livre sur l'arrivée d'un bébé, déguisement, puzzle</td><td>Jouer au grand, mettre des mots sur ce qu'il vit</td></tr>
+<tr><td>6 à 8 ans</td><td>Appareil photo enfant, album photo à remplir, jeu de société, kit créatif</td><td>Un rôle à lui : photographe, conteur, maître du jeu</td></tr>
+<tr><td>9 ans et plus</td><td>Livre ou BD qu'il attend, casque audio, carnet ou journal, sortie avec un parent</td><td>Du temps rien qu'à lui, un peu d'autonomie</td></tr>
+</tbody>
+</table>
+<h3>Avant 3 ans : imiter et jouer au parent</h3>
+<p>À cet âge, l'enfant comprend mal ce qui se passe, mais il observe tout. Un poupon avec un biberon, une poussette de poupée ou une petite baignoire lui permet de faire comme papa et maman. Un doudou assorti à celui du bébé crée aussi un lien. Vérifie toujours l'âge indiqué sur l'emballage : certains jouets avec de petites pièces ne conviennent pas avant 3 ans.</p>
+<p><a href="{AMZ:poupon biberon enfant 2 ans}" rel="sponsored nofollow noopener" target="_blank">Voir les poupons pour les petits</a></p>
+<h3>De 3 à 5 ans : mettre des mots sur le changement</h3>
+<p>C'est l'âge où les livres sur l'arrivée d'un petit frère ou d'une petite sœur font merveille. Ils aident l'enfant à dire ce qu'il ressent, y compris l'agacement ou la tristesse, et rassurent sur sa place. Lis-le avec lui avant la naissance, puis après, quand il le demande. Un déguisement ou un jeu qu'il ouvre « en grand » complète bien.</p>
+<p><a href="{AMZ:livre enfant arrivee petit frere petite soeur}" rel="sponsored nofollow noopener" target="_blank">Voir les livres sur l'arrivée d'un bébé</a></p>
+<h3>De 6 à 8 ans : lui confier un rôle</h3>
+<p>Un enfant de cet âge aime qu'on lui fasse confiance. Un appareil photo pour enfant, avec la mission de faire les premières photos du bébé, ou un album à remplir lui donnent une vraie responsabilité. Un jeu de société à partager avec un parent pendant la sieste du bébé est aussi une excellente idée : il garantit un moment rien qu'à lui.</p>
+<p><a href="{AMZ:appareil photo enfant}" rel="sponsored nofollow noopener" target="_blank">Voir les appareils photo pour enfants</a></p>
+<h3>9 ans et plus : du temps et un peu d'autonomie</h3>
+<p>Les plus grands ont souvent moins besoin d'un objet que d'attention. Un livre ou une BD qu'il attend, un casque pour écouter sa musique quand le bébé pleure, ou un « bon pour une sortie » avec papa ou maman. Ce dernier cadeau coûte peu et compte beaucoup.</p>
+<p><a href="{AMZ:casque audio enfant}" rel="sponsored nofollow noopener" target="_blank">Voir les casques pour enfants</a></p>
+<h2>Les cadeaux souvenirs à partager</h2>
+<p>Certains cadeaux relient les deux enfants : des tee-shirts assortis « grand frère » ou « grande sœur » et « petit frère » ou « petite sœur », un cadre avec deux emplacements pour leurs photos, ou un livre de naissance où l'aîné peut dessiner. Ce sont souvent ceux que la famille garde le plus longtemps.</p>
+<p><a href="{AMZ:tee shirt grand frere}" rel="sponsored nofollow noopener" target="_blank">Voir les tee-shirts grand frère et grande sœur</a></p>
+<h2>Astuces pour bien l'offrir</h2>
+<ul>
+<li><strong>Prévois un petit stock</strong> de cadeaux simples (livre, autocollants, petite voiture) pour les visiteurs qui n'apportent rien pour l'aîné. Tu en sortiras un au bon moment.</li>
+<li><strong>Glisse une ligne sur ta liste</strong> : beaucoup de proches demandent quoi offrir au grand. Tu peux ajouter une petite rubrique pour lui dans ta liste de naissance. Notre guide sur <a href="{R}liste-de-naissance-deuxieme-enfant/">la liste de naissance du deuxième enfant</a> explique comment faire.</li>
+<li><strong>Ne cache pas le bébé derrière le cadeau</strong> : le cadeau ouvre la rencontre, il ne la remplace pas. Laisse l'aîné toucher, regarder, poser ses questions.</li>
+<li><strong>Garde un moment rien qu'à lui</strong> dans les semaines qui suivent. C'est souvent le meilleur cadeau de tous.</li>
+</ul>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Un cadeau trop « bébé »</strong> pour un aîné qui veut justement être grand.</li>
+<li><strong>Un cadeau-récompense</strong> du genre « tu l'auras si tu es sage avec ton frère » : il charge le lien d'une condition.</li>
+<li><strong>Un cadeau trop gros</strong> qui éclipse tout : l'enjeu est qu'il se sente important, pas de lui offrir le plus beau jouet de l'année.</li>
+<li><strong>Oublier les jumeaux ou les fratries</strong> : s'il y a plusieurs aînés, prévois un cadeau pour chacun, même modeste.</li>
+</ul>
+<p>Tu prépares tout le reste ? Notre <a href="{R}checklist/">checklist de naissance</a> t'aide à ne rien oublier, et nos <a href="{R}idees-cadeau-de-naissance/">idées de cadeaux de naissance</a> peuvent inspirer tes proches. Si la jalousie s'installe durablement, parles-en à ton médecin, à ta sage-femme ou au pédiatre, qui ont l'habitude de ces situations.</p>
+""",
+  faq=[("Quel cadeau offrir au grand frère à la naissance du bébé ?", "Un cadeau adapté à son âge et rien qu'à lui : un poupon pour les petits, un livre sur l'arrivée d'un bébé vers 3 à 5 ans, un appareil photo ou un jeu de société vers 6 à 8 ans, du temps avec un parent pour les plus grands."),
+       ("Faut-il faire un cadeau de la part du bébé à l'aîné ?", "Ce n'est pas obligatoire, mais c'est une tradition qui aide souvent la première rencontre à la maternité à se passer dans la joie. Choisis un objet qu'il a vraiment envie d'avoir."),
+       ("Quel livre pour préparer un enfant à l'arrivée d'un bébé ?", "Un album sur l'arrivée d'un petit frère ou d'une petite sœur, adapté à son âge, à lire ensemble avant et après la naissance. Il l'aide à exprimer ce qu'il ressent, y compris la jalousie."),
+       ("Que faire si les invités n'apportent rien pour l'aîné ?", "Garde un petit stock de cadeaux simples à la maison, et ajoute une rubrique pour l'aîné dans ta liste de naissance : les proches y pensent souvent quand on leur donne l'idée.")],
+  short="Cadeau grand frère grande sœur")
