@@ -1109,9 +1109,9 @@ g("comment-choisir-transat-bebe/",
 
 AUTO_META['meilleurs-livres-bebe/'] = ('🏆', 'ciel')
 g("meilleurs-livres-bebe/",
-  "Meilleurs livres bébé 2026 : top 10 pour ta liste de naissance",
+  "Meilleurs livres bébé 2026 : top 10 pour Noël ou la naissance",
   "Meilleurs livres pour bébé de 0 à 3 ans : top 10 pour ta liste de naissance",
-  "Tout-carton, livres à toucher, sonores, en tissu et classiques comme La chenille qui fait des trous : 10 livres pour bébé à mettre sur ta liste de naissance.",
+  "Tout-carton, à toucher, sonores ou en tissu : notre top 10 des livres pour bébé à offrir à Noël ou à mettre sur ta liste de naissance, selon l'âge de bébé.",
   """
 <p>Les livres pour bébé sont parmi les cadeaux les plus simples à mettre sur une liste de naissance : ils servent dès les premières semaines et suivent ton enfant jusqu'à ses 3 ans. Pour un tout premier livre, prends un album tout-carton qu'il peut mordiller sans risque, comme <em>Bébés chouettes</em> ou <em>La chenille qui fait des trous</em>. Ajoute un livre à toucher vers 6 mois, et garde les albums plus longs comme <em>Petit-Bleu et Petit-Jaune</em> pour ses 3 ans.</p>
 <p>À cet âge, un bon livre n'est pas celui qui raconte le plus. C'est celui qui résiste aux petites mains, qui se lit en deux minutes et que ton enfant va te tendre vingt fois de suite. On a retenu dix livres disponibles en France, rangés du plus petit âge au plus grand.</p>
