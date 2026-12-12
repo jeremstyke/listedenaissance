@@ -2523,3 +2523,70 @@ g("cadeau-grand-frere-grande-soeur-naissance/",
        ("Quel livre pour préparer un enfant à l'arrivée d'un bébé ?", "Un album sur l'arrivée d'un petit frère ou d'une petite sœur, adapté à son âge, à lire ensemble avant et après la naissance. Il l'aide à exprimer ce qu'il ressent, y compris la jalousie."),
        ("Que faire si les invités n'apportent rien pour l'aîné ?", "Garde un petit stock de cadeaux simples à la maison, et ajoute une rubrique pour l'aîné dans ta liste de naissance : les proches y pensent souvent quand on leur donne l'idée.")],
   short="Cadeau grand frère grande sœur")
+
+AUTO_META['cadeau-naissance-pas-cher/'] = ('🎁', 'miel')
+g("cadeau-naissance-pas-cher/",
+  "Cadeau de naissance pas cher : idées utiles à moins de 20 €",
+  "Cadeau de naissance pas cher : 15 idées utiles à moins de 20 €",
+  "Un cadeau de naissance pas cher peut faire plaisir : 15 idées utiles à moins de 20 € pour bébé et les parents, les bonnes tailles, la sécurité et les pièges.",
+  """
+<p><strong>En bref</strong> : un cadeau de naissance pas cher fait plaisir quand il sert tout de suite ou dans quelques mois. Avec 20 € environ, vise un body ou un pyjama en taille 6 mois, un livre cartonné, un hochet ou un anneau de dentition marqué CE, des langes en coton, une gigoteuse d'occasion en bon état ou un petit cadeau pour la maman. Le geste compte plus que le prix, à condition d'éviter les gadgets qui finissent au fond d'un placard.</p>
+<p>Tu es invité à voir le bébé d'une amie, d'une cousine ou d'un voisin, et tu ne veux pas arriver les mains vides sans faire exploser ton budget ? Bonne nouvelle : les jeunes parents ont surtout besoin de choses simples, qui s'usent vite et qu'on rachète souvent. Chez Ma liste bébé, nous classons ces idées selon ce qu'elles apportent vraiment à la famille, pas selon leur effet au moment du déballage.</p>
+{CTA}
+<p>Le premier réflexe utile : demander aux parents s'ils ont une liste de naissance. Un article à petit prix y est souvent encore libre, et tu es sûr qu'il servira.</p>
+<h2>15 idées de cadeaux de naissance à petit prix</h2>
+<p>Les prix changent selon la marque, la boutique et les promotions : ce tableau donne des familles d'idées qui tiennent souvent dans un budget de 20 €, pas des prix garantis.</p>
+<table>
+<thead><tr><th>Idée</th><th>Pour qui</th><th>Pourquoi ça marche</th></tr></thead>
+<tbody>
+<tr><td>Body ou pyjama taille 6 mois</td><td>Bébé</td><td>Les tailles naissance sont vite trop petites et déjà offertes en nombre</td></tr>
+<tr><td>Lot de langes en coton</td><td>Bébé et parents</td><td>Servent à tout : bavoir, tapis de change, protection d'épaule</td></tr>
+<tr><td>Bavoirs ou bavoirs bandana</td><td>Bébé</td><td>Indispensables dès les premiers rots, puis pendant la diversification</td></tr>
+<tr><td>Livre cartonné ou en tissu</td><td>Bébé</td><td>Dure des années, se lit dès les premiers mois</td></tr>
+<tr><td>Hochet ou anneau de dentition</td><td>Bébé</td><td>Petit, utile, facile à choisir (marquage CE à vérifier)</td></tr>
+<tr><td>Bonnet, chaussons ou chaussettes antidérapantes</td><td>Bébé</td><td>Pratique selon la saison de naissance</td></tr>
+<tr><td>Attache-tétine</td><td>Bébé</td><td>Évite de ramasser la tétine dix fois par jour (norme NF EN 12586)</td></tr>
+<tr><td>Thermomètre de bain</td><td>Parents</td><td>Rassure pour les premiers bains</td></tr>
+<tr><td>Gants de toilette et cape de bain</td><td>Bébé</td><td>Toujours utiles, on n'en a jamais assez</td></tr>
+<tr><td>Coussin ou crème pour la maman</td><td>Maman</td><td>On pense souvent au bébé et on oublie la mère</td></tr>
+<tr><td>Livre audio ou roman pour les tétées</td><td>Maman</td><td>Occupe les longues heures assise</td></tr>
+<tr><td>Cadre ou album pour les premières photos</td><td>Famille</td><td>Un souvenir qui reste</td></tr>
+<tr><td>Plat cuisiné maison</td><td>Parents</td><td>Un repas de moins à préparer, souvent le cadeau le plus remercié</td></tr>
+<tr><td>Bon pour du babysitting ou du ménage</td><td>Parents</td><td>Ne coûte rien, sinon ton temps</td></tr>
+<tr><td>Participation à un cadeau commun</td><td>Famille</td><td>Tes 20 € aident à offrir un gros article de la liste</td></tr>
+</tbody>
+</table>
+<h2>Les vêtements : choisis une taille d'avance</h2>
+<p>C'est l'erreur la plus fréquente : tout le monde offre du 1 mois, et le bébé le porte quelques semaines à peine. Prends plutôt du 3 mois ou du 6 mois, et pense à la saison : un pyjama chaud en 6 mois pour un bébé né en juin ne servira qu'en plein été. Pour avoir une idée des quantités dont les parents ont besoin, notre guide <a href="{R}combien-de-bodies-et-pyjamas-pour-bebe/">combien de bodies et de pyjamas pour bébé</a> donne des repères par taille.</p>
+<p>Préfère des matières douces et faciles à laver, avec une ouverture pratique (pressions à l'entrejambe, encolure américaine). Les petites fantaisies collées ou cousues, comme les boutons décoratifs ou les sequins, sont à éviter chez un nourrisson.</p>
+<p><a href="{AMZ:body bebe coton 6 mois lot}" rel="sponsored nofollow noopener" target="_blank">Voir les lots de bodies en 6 mois</a></p>
+<h2>Les jouets : petit prix, mais sécurité d'abord</h2>
+<p>Un jouet à 10 € peut être parfaitement sûr, à condition de vérifier trois choses. Selon le site du ministère de l'Économie, le jouet doit porter le marquage CE, et la mention « Ne convient pas aux enfants de moins de 36 mois » signale un jouet interdit aux tout-petits, souvent à cause de petites pièces. Le même guide conseille d'acheter sur un site de confiance et de consulter RappelConso en cas de doute.</p>
+<p>Pour un nouveau-né, reste sur des formes simples : un hochet léger, un anneau de dentition, un livre en tissu, une peluche sans petits éléments qui se détachent. Les jouets à piles bouton ou à aimants ne sont pas des cadeaux de naissance.</p>
+<p><a href="{AMZ:hochet bebe naissance}" rel="sponsored nofollow noopener" target="_blank">Voir les hochets pour nouveau-né</a></p>
+<h2>Le livre, le cadeau malin à petit budget</h2>
+<p>Un imagier cartonné ou un livre en tissu se lit dès les premiers mois et se transmet ensuite aux petits frères et sœurs. Écris un petit mot sur la page de garde : c'est souvent ce qui en fait un souvenir. Pour des idées par âge, regarde notre sélection des <a href="{R}meilleurs-livres-bebe/">meilleurs livres pour bébé</a>.</p>
+<p><a href="{AMZ:livre bebe cartonne imagier}" rel="sponsored nofollow noopener" target="_blank">Voir les livres cartonnés pour bébé</a></p>
+<h2>Penser aussi aux parents</h2>
+<p>Les premières semaines, les parents dorment peu et mangent ce qu'ils trouvent. Un plat cuisiné maison, un sac de courses déposé sur le palier ou une heure de babysitting pour qu'ils fassent une sieste valent bien plus que leur coût. Pour la maman, une crème pour les mains, une bouteille isotherme pour boire pendant les tétées ou un bon roman font aussi plaisir. Notre guide <a href="{R}cadeau-maman-apres-accouchement/">cadeau pour maman après l'accouchement</a> donne d'autres pistes.</p>
+<p><a href="{AMZ:gourde isotherme paille}" rel="sponsored nofollow noopener" target="_blank">Voir les bouteilles isothermes</a></p>
+<h2>Se mettre à plusieurs pour un cadeau plus utile</h2>
+<p>Si tu fais partie d'un groupe d'amis, d'une équipe au travail ou d'une grande famille, réunir plusieurs petits budgets permet d'offrir un article qui pèse dans la liste : un transat, un babyphone ou une partie de la poussette. Pour s'organiser sans doublon et savoir qui offre quoi, le site <a href="https://qui-offre-a-qui.fr/">Qui offre à qui</a> fait la répartition gratuitement.</p>
+<h2>Les cadeaux pas chers à éviter</h2>
+<ul>
+<li><strong>Les vêtements en taille naissance</strong> : ils sont déjà nombreux et vite trop petits.</li>
+<li><strong>Les gadgets « mignons » mais inutiles</strong> : chaussons de cérémonie, accessoires de déco qui prennent la poussière.</li>
+<li><strong>Les produits de soin parfumés</strong> pour le bébé : mieux vaut laisser les parents choisir avec la sage-femme ou le pédiatre ce qui convient à sa peau.</li>
+<li><strong>Les jouets sans marquage CE</strong> ou achetés sur des sites inconnus à prix cassé.</li>
+<li><strong>Les tétines et biberons</strong> : chaque bébé a ses préférences, et les parents en ont souvent déjà.</li>
+</ul>
+<h2>Comment emballer et présenter un petit cadeau</h2>
+<p>Un petit cadeau gagne beaucoup avec une jolie présentation : un body roulé et noué avec un ruban, un lange qui sert lui-même de papier cadeau, une carte avec un mot sincère pour les parents. Ce mot compte souvent plus que le prix. Et si tu passes à la maternité, garde la visite courte : les parents te remercieront aussi pour ça.</p>
+<p>Tu cherches d'autres pistes, quel que soit le budget ? Nos <a href="{R}idees-cadeau-de-naissance/">idées de cadeaux de naissance</a> couvrent toutes les gammes de prix. Et si c'est toi qui prépares l'arrivée de bébé avec peu de moyens, notre guide <a href="{R}liste-de-naissance-petit-budget/">liste de naissance petit budget</a> et notre <a href="{R}checklist/">checklist de naissance</a> t'aideront à faire le tri.</p>
+<p class="sources"><strong>Sources</strong> : <a href="https://www.economie.gouv.fr/particuliers/choix-conseil-achat-jouets-securite-enfants" target="_blank" rel="noopener">economie.gouv.fr, Nos conseils pour choisir les jouets de vos enfants en toute sécurité</a>, <a href="https://www.boutique.afnor.org/fr-fr/norme/nf-en-12586/articles-de-puericulture-attachesucette-exigences-de-securite-et-methodes-dessai/fa200253/443136" target="_blank" rel="noopener">AFNOR, norme NF EN 12586 (attache-sucette)</a>, <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">RappelConso</a> (vérifié le 12 décembre 2026)</p>
+""",
+  faq=[("Quel cadeau de naissance offrir avec 20 € ?", "Un body ou un pyjama en taille 3 ou 6 mois, un lot de langes, un livre cartonné ou un hochet marqué CE tiennent souvent dans ce budget. Tu peux aussi participer à un cadeau commun pour offrir un article plus important de la liste de naissance."),
+       ("Est-ce mal vu d'offrir un cadeau de naissance pas cher ?", "Non. Les parents retiennent surtout l'attention et l'utilité du cadeau. Un petit cadeau bien choisi, accompagné d'un mot sincère, fait souvent plus plaisir qu'un objet cher qui ne sert pas."),
+       ("Quelle taille de vêtement offrir pour une naissance ?", "Plutôt du 3 mois ou du 6 mois, car les tailles naissance et 1 mois sont vite trop petites et souvent déjà offertes. Pense à la saison à laquelle le bébé portera cette taille."),
+       ("Comment savoir si un jouet pas cher est sûr pour un bébé ?", "Vérifie le marquage CE et l'absence de la mention « Ne convient pas aux enfants de moins de 36 mois ». Évite les petites pièces, les piles bouton et les aimants, et achète sur un site de confiance.")],
+  short="Cadeau de naissance pas cher")
