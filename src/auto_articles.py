@@ -2590,3 +2590,77 @@ g("cadeau-naissance-pas-cher/",
        ("Quelle taille de vêtement offrir pour une naissance ?", "Plutôt du 3 mois ou du 6 mois, car les tailles naissance et 1 mois sont vite trop petites et souvent déjà offertes. Pense à la saison à laquelle le bébé portera cette taille."),
        ("Comment savoir si un jouet pas cher est sûr pour un bébé ?", "Vérifie le marquage CE et l'absence de la mention « Ne convient pas aux enfants de moins de 36 mois ». Évite les petites pièces, les piles bouton et les aimants, et achète sur un site de confiance.")],
   short="Cadeau de naissance pas cher")
+
+AUTO_META['cadeau-naissance-collegue/'] = ('💼', 'ciel')
+g("cadeau-naissance-collegue/",
+  "Cadeau de naissance pour une collègue : idées et cagnotte",
+  "Cadeau de naissance pour une collègue : idées, cagnotte et mot à écrire",
+  "Cadeau de naissance pour une collègue : idées collectives, organisation de la cagnotte au bureau, montant par personne et exemples de mots à écrire sur la carte.",
+  """
+<p><strong>En bref</strong> : pour une collègue qui vient d'accoucher, le plus simple est un cadeau collectif. Une personne lance une cagnotte, chacun donne ce qu'il veut sans montant imposé, et l'équipe offre un article de sa liste de naissance, une carte cadeau ou un bel objet pour bébé, avec une carte signée par tous. Si sa liste de naissance est en ligne, c'est la meilleure piste : tu es sûr que le cadeau servira.</p>
+<p>Une collègue est partie en congé maternité, la nouvelle de la naissance tombe dans la boîte mail de l'équipe, et tout le monde se tourne vers toi : « On lui offre quelque chose ? ». Oui, et ce n'est pas compliqué. Chez Ma liste bébé, nous te donnons ici la méthode qui évite les malaises (montant, qui donne, qui ne donne pas), les idées qui font plaisir et des exemples de messages pour la carte.</p>
+{CTA}
+<h2>Cadeau individuel ou cadeau collectif ?</h2>
+<p>Au travail, le cadeau commun est presque toujours le meilleur choix. Il permet d'offrir quelque chose d'utile au lieu de dix petits objets, il évite de comparer qui a donné quoi, et il laisse chacun participer selon ses moyens. Le cadeau individuel garde sa place si tu es très proche de cette collègue : dans ce cas, offre-le en plus, en dehors du bureau.</p>
+<table>
+<thead><tr><th>Situation</th><th>Ce qui marche le mieux</th></tr></thead>
+<tbody>
+<tr><td>Toute l'équipe ou le service</td><td>Cagnotte et un cadeau commun de sa liste de naissance</td></tr>
+<tr><td>Deux ou trois collègues proches</td><td>Un cadeau partagé plus personnel (vêtements en 6 mois, livre, cadeau pour elle)</td></tr>
+<tr><td>Une collègue que tu connais peu</td><td>Participer à la cagnotte et signer la carte, c'est suffisant</td></tr>
+<tr><td>Une amie au travail</td><td>Cagnotte avec l'équipe, plus un petit mot ou un petit cadeau de ta part</td></tr>
+<tr><td>Le cadeau prévu par le CSE</td><td>Il ne remplace pas le geste de l'équipe : les deux se cumulent sans problème</td></tr>
+</tbody>
+</table>
+<h2>Organiser la cagnotte au bureau, étape par étape</h2>
+<ol>
+<li><strong>Une seule personne pilote.</strong> Celle qui lance l'idée centralise l'argent et le choix. Préviens le manager pour qu'il ne lance pas une deuxième collecte de son côté.</li>
+<li><strong>Un message clair et discret.</strong> Un mail ou un message dans le canal de l'équipe suffit : la nouvelle, l'idée du cadeau, la date limite, et le moyen de participer. Ne mets pas en copie la collègue concernée, même si elle lit ses mails pendant son congé.</li>
+<li><strong>Un montant libre.</strong> N'impose jamais de somme. Tu peux donner un repère (« quelques euros chacun, ce que vous voulez ») mais chacun doit pouvoir donner peu ou ne rien donner sans être repéré.</li>
+<li><strong>Une cagnotte en ligne ou une enveloppe.</strong> En télétravail ou sur plusieurs sites, une cagnotte en ligne gratuite évite de courir après les billets. Au bureau, une enveloppe qui circule reste très efficace. Dans les deux cas, ne publie pas la liste des montants.</li>
+<li><strong>Une date limite courte.</strong> Une semaine est un bon délai. Au-delà, la collecte s'essouffle et le cadeau arrive quand le bébé a déjà trois mois.</li>
+<li><strong>La carte signée par tous.</strong> Une carte papier qui passe de bureau en bureau, ou une carte en ligne si l'équipe est dispersée. Même ceux qui n'ont pas donné peuvent la signer.</li>
+</ol>
+<p>Un bon réflexe : demander discrètement à une collègue proche de la jeune maman si elle a une liste de naissance et ce qui lui manque. Si elle n'en a pas, notre guide <a href="{R}quoi-mettre-dans-une-liste-de-naissance/">quoi mettre dans une liste de naissance</a> te donne les articles qui servent vraiment, pour choisir dans le même esprit.</p>
+<h2>Quelles idées de cadeaux collectifs ?</h2>
+<p>Avec une cagnotte d'équipe, tu peux viser un article que les parents n'achètent pas tout de suite parce qu'il coûte cher, mais qui servira tous les jours.</p>
+<h3>Un article de sa liste de naissance</h3>
+<p>C'est le choix le plus sûr. Un transat, un babyphone, une chaise haute ou une participation à la poussette : tu sais que c'est voulu, et tu évites les doublons. Si la liste est en ligne, tu peux souvent faire livrer directement chez elle.</p>
+<p><a href="{AMZ:transat bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les transats pour bébé</a></p>
+<h3>Un bel objet pour bébé</h3>
+<p>Sans liste, choisis un objet utile pendant longtemps : une gigoteuse en taille 6 à 18 mois, un tapis d'éveil, une couverture de qualité ou un coffret de livres cartonnés. Évite les tailles naissance : tout le monde en offre et elles servent à peine quelques semaines.</p>
+<p><a href="{AMZ:tapis d'eveil bebe}" rel="sponsored nofollow noopener" target="_blank">Voir les tapis d'éveil</a></p>
+<h3>Un cadeau pour elle</h3>
+<p>Tout le monde pense au bébé, beaucoup moins à la maman. Un coffret de soins, un bon pour un massage, une bouteille isotherme pour les tétées ou un abonnement de repas livrés font souvent très plaisir. Notre guide <a href="{R}cadeau-maman-apres-accouchement/">cadeau pour maman après l'accouchement</a> donne d'autres pistes.</p>
+<p><a href="{AMZ:coffret cadeau maman naissance}" rel="sponsored nofollow noopener" target="_blank">Voir les coffrets pour jeune maman</a></p>
+<h3>Une carte cadeau</h3>
+<p>Pratique quand personne ne connaît ses goûts : une carte cadeau d'une enseigne de puériculture ou d'un site marchand lui laisse le choix. Ajoute un petit objet symbolique (un body rigolo en 6 mois, un doudou) pour que le cadeau ne se résume pas à une carte.</p>
+<h2>Combien donner pour une collègue ?</h2>
+<p>Il n'existe pas de montant officiel, et c'est tant mieux. Chacun donne selon sa proximité avec la collègue et ses moyens. Ce qui compte, c'est que la collecte reste libre et anonyme : personne ne doit savoir qui a donné combien. Pour une collègue que tu connais à peine, quelques euros sont tout à fait corrects. Pour une collègue proche, tu peux donner davantage, ou ajouter un petit cadeau personnel à part.</p>
+<p>Si tu dois offrir seul un petit cadeau, nos idées de <a href="{R}cadeau-naissance-pas-cher/">cadeaux de naissance pas chers</a> à moins de 20 € conviennent très bien au bureau.</p>
+<h2>Quoi écrire sur la carte ?</h2>
+<p>Reste simple, chaleureux et sans conseils non demandés. Quelques exemples à adapter :</p>
+<ul>
+<li>« Toutes nos félicitations pour la naissance de [prénom] ! Profite bien de ces premières semaines, on pense fort à vous. L'équipe »</li>
+<li>« Bienvenue à [prénom] ! On a hâte de voir les photos. Repose-toi, le bureau peut attendre. »</li>
+<li>« Félicitations aux heureux parents ! Plein de douceur pour vous trois. »</li>
+<li>« Une nouvelle collègue est née : félicitations ! On te souhaite plein de belles nuits (un jour). »</li>
+</ul>
+<p>Évite les blagues sur le retour au travail, le poids ou le sommeil si tu ne connais pas bien la collègue : la période peut être plus difficile qu'il n'y paraît.</p>
+<h2>Quand et comment le remettre ?</h2>
+<p>Pas besoin d'attendre son retour : le cadeau peut être envoyé chez elle dans les semaines qui suivent la naissance, avec la carte. Si quelqu'un de l'équipe la voit en dehors du travail, il peut le lui apporter, en gardant la visite courte. Si la collègue préfère garder ses distances pendant son congé, un colis livré est la solution la plus respectueuse. Tu peux aussi attendre son retour pour un petit moment convivial, mais le bébé aura alors grandi : préfère dans ce cas des vêtements en 12 ou 18 mois.</p>
+<h2>Les erreurs à éviter au bureau</h2>
+<ul>
+<li><strong>Imposer un montant</strong> ou afficher qui a donné : c'est la source de malaise numéro un.</li>
+<li><strong>Oublier quelqu'un</strong> : pense aux collègues en télétravail, à temps partiel ou sur un autre site.</li>
+<li><strong>Lancer deux cagnottes</strong> en parallèle : vérifie avant avec le manager ou les proches de la collègue.</li>
+<li><strong>Offrir des produits de soin parfumés pour le bébé</strong> : les parents préfèrent choisir avec la sage-femme ou le pédiatre.</li>
+<li><strong>Traîner</strong> : un cadeau qui arrive trois mois après la naissance perd de son charme.</li>
+</ul>
+<p>Tu organises souvent les cadeaux de l'équipe ? Pour les anniversaires ou les fêtes de fin d'année, un tirage au sort entre collègues évite d'avoir à tout gérer seul : <a href="https://qui-offre-a-qui.fr/cadeau-secret-santa-collegue/">Qui offre à qui</a> le fait gratuitement. Et pour plus d'idées pour bébé, quel que soit le budget, regarde nos <a href="{R}idees-cadeau-de-naissance/">idées de cadeaux de naissance</a> et notre <a href="{R}checklist/">checklist de naissance</a>.</p>
+""",
+  faq=[("Combien donner pour le cadeau de naissance d'une collègue ?", "Il n'y a pas de montant fixe. Chacun donne librement selon sa proximité avec la collègue et ses moyens, et la collecte doit rester anonyme. Quelques euros suffisent pour une collègue que tu connais peu."),
+       ("Faut-il offrir un cadeau de naissance à une collègue ?", "Ce n'est pas une obligation, mais c'est une attention appréciée. Un cadeau collectif de l'équipe, avec une carte signée par tous, est la façon la plus simple et la plus courante de marquer le coup."),
+       ("Quel cadeau collectif offrir pour une naissance au travail ?", "Le plus sûr est un article de sa liste de naissance. Sans liste, choisis un objet utile longtemps (tapis d'éveil, gigoteuse en 6 à 18 mois, coffret de livres), un cadeau pour la maman ou une carte cadeau."),
+       ("Quand offrir le cadeau de naissance à une collègue en congé maternité ?", "Dans les semaines qui suivent la naissance, en l'envoyant chez elle avec la carte de l'équipe. Attendre son retour reste possible, mais choisis alors des vêtements dans une taille plus grande.")],
+  short="Cadeau naissance collègue")
