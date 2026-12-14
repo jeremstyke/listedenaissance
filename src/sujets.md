@@ -11,7 +11,7 @@
 - [x] cadeau-grand-frere-grande-soeur-naissance/ | cadeau pour le grand frère à la naissance | idées par âge
 - [x] cadeau-naissance-pas-cher/ | cadeau de naissance pas cher | idées utiles moins de 20 €, publié le 12 déc 2026
 - [x] cadeau-naissance-collegue/ | cadeau de naissance pour une collègue | cagnotte de bureau, idées collectives, montant habituel, mot à écrire
-- [ ] porte-bebe-ou-echarpe-de-portage/ | porte-bébé ou écharpe de portage | comparatif clair, selon l'âge et l'usage
+- [x] porte-bebe-ou-echarpe-de-portage/ | porte-bébé ou écharpe de portage | comparatif clair, selon l'âge et l'usage
 - [x] siege-auto-pivotant-ou-pas/ | siège auto pivotant ou pas | avantages, prix, voitures
 - [ ] comment-choisir-lit-parapluie/ | comment choisir un lit parapluie | poids, pliage, matelas, usage voyage
 - [ ] comment-choisir-biberon/ | comment choisir un biberon | verre ou plastique, tétines, anti-coliques

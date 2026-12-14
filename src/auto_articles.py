@@ -1862,6 +1862,7 @@ g("meilleur-porte-bebe/",
 <li><strong>Respecte les limites de poids et d'âge</strong> de la notice, surtout pour le face au monde et le dos, et vérifie avant chaque usage l'état des coutures, des sangles et des boucles.</li>
 </ul>
 <p>Ces repères reprennent les conseils de Santé Canada sur les porte-bébés. Si ton bébé a moins de 4 mois, est né prématurément, a un petit poids ou un souci de santé, demande l'avis de ton pédiatre ou de ta sage-femme avant de commencer. Une séance avec un moniteur de portage aide aussi beaucoup à bien régler son porte-bébé les premières fois.</p>
+<p>Tu hésites encore entre un porte-bébé et une écharpe ? Notre guide <a href="{R}porte-bebe-ou-echarpe-de-portage/">porte-bébé ou écharpe de portage</a> compare les deux selon l'âge et l'usage.</p>
 """,
   faq=[("Faut-il mettre un porte-bébé sur sa liste de naissance ?", "Oui, c'est un bon cadeau commun : il sert dès la naissance, jusqu'à 1 an environ pour un modèle nouveau-né et jusqu'à 3 ou 4 ans pour un préformé évolutif. Comme le confort dépend beaucoup du porteur, essaie-le avant d'indiquer le modèle exact, ou demande une participation."),
        ("À partir de quand peut-on porter bébé dans un porte-bébé physiologique ?", "Dès la naissance avec un modèle prévu pour le nouveau-né, en général à partir de 3,2 ou 3,5 kg selon le fabricant. Certains, comme le Babymoov Moov & Boost, demandent un réducteur pour les premières semaines. En cas de prématurité ou de petit poids, demande d'abord l'avis de ton pédiatre ou de ta sage-femme."),
@@ -2664,3 +2665,60 @@ g("cadeau-naissance-collegue/",
        ("Quel cadeau collectif offrir pour une naissance au travail ?", "Le plus sûr est un article de sa liste de naissance. Sans liste, choisis un objet utile longtemps (tapis d'éveil, gigoteuse en 6 à 18 mois, coffret de livres), un cadeau pour la maman ou une carte cadeau."),
        ("Quand offrir le cadeau de naissance à une collègue en congé maternité ?", "Dans les semaines qui suivent la naissance, en l'envoyant chez elle avec la carte de l'équipe. Attendre son retour reste possible, mais choisis alors des vêtements dans une taille plus grande.")],
   short="Cadeau naissance collègue")
+
+AUTO_META['porte-bebe-ou-echarpe-de-portage/'] = ('🤱', 'menthe')
+g("porte-bebe-ou-echarpe-de-portage/",
+  "Porte-bébé ou écharpe de portage : lequel choisir ?",
+  "Porte-bébé ou écharpe de portage : lequel choisir selon l'âge et l'usage",
+  "Porte-bébé ou écharpe de portage ? Comparatif clair selon l'âge de bébé, la facilité, le confort et le prix, et lequel mettre sur ta liste de naissance.",
+  """
+<p><strong>En bref</strong> : l'écharpe de portage s'adapte à tous les gabarits dès la naissance mais demande un peu d'entraînement ; le porte-bébé physiologique s'installe en quelques secondes et convient mieux aux sorties rapides et aux papas ou mamans qui n'aiment pas nouer. Beaucoup de parents commencent avec une écharpe extensible les premières semaines, puis passent au porte-bébé quand bébé grandit.</p>
+<p>Porter son bébé, c'est l'avoir contre soi tout en gardant les mains libres. Mais entre l'écharpe, le porte-bébé, la sling et le préformé, on s'y perd vite, surtout quand on prépare sa liste de naissance. Chez Ma liste bébé, on te donne les vrais critères pour trancher selon ton usage, sans te noyer sous les modèles.</p>
+{CTA}
+<h2>Le tableau pour choisir en 30 secondes</h2>
+<table>
+<thead><tr><th>Critère</th><th>Écharpe de portage</th><th>Porte-bébé physiologique</th></tr></thead>
+<tbody>
+<tr><td>Dès la naissance</td><td>Oui, s'adapte à tous les petits gabarits</td><td>Oui si le modèle le prévoit (réglage d'assise ou réducteur)</td></tr>
+<tr><td>Mise en place</td><td>Nouage à apprendre, quelques minutes</td><td>Boucles et sangles, quelques secondes</td></tr>
+<tr><td>Ajustement</td><td>Très fin, au millimètre</td><td>Bon, selon les réglages</td></tr>
+<tr><td>Partage entre parents</td><td>Facile, une seule taille</td><td>Facile si les sangles se règlent bien</td></tr>
+<tr><td>Bébé plus lourd</td><td>Écharpe tissée conseillée</td><td>Ceinture ventrale qui soulage le dos</td></tr>
+<tr><td>Chaleur en été</td><td>Plusieurs épaisseurs de tissu</td><td>Souvent un panneau en filet aéré</td></tr>
+<tr><td>Budget</td><td>Plutôt moins cher</td><td>Plutôt plus cher</td></tr>
+</tbody>
+</table>
+<h2>L'écharpe de portage : pour qui ?</h2>
+<p>L'écharpe est une longue bande de tissu que tu noues autour de toi. Il en existe deux grandes familles.</p>
+<ul>
+<li><strong>L'écharpe extensible</strong> (jersey) : souple et douce, on la noue une fois le matin et on glisse bébé dedans. Elle est très appréciée les premières semaines, mais elle devient moins confortable quand bébé prend du poids.</li>
+<li><strong>L'écharpe tissée</strong> : plus rigide, elle tient mieux un bébé plus lourd et permet le portage sur le dos plus tard. Elle demande un vrai apprentissage.</li>
+</ul>
+<p>L'écharpe te plaira si tu aimes l'ajustement parfait et le côté cocon, et si tu acceptes de regarder quelques tutos ou d'aller à un atelier de portage. Beaucoup de maternités et de sages-femmes en proposent.</p>
+<p><a href="{AMZ:echarpe de portage extensible naissance}" rel="sponsored nofollow noopener" target="_blank">Voir les écharpes de portage extensibles</a></p>
+<h2>Le porte-bébé physiologique : pour qui ?</h2>
+<p>Le porte-bébé physiologique, aussi appelé préformé, ressemble à un petit sac ventral avec des bretelles et une ceinture. On le boucle, on règle, c'est prêt. C'est le choix des parents pressés, de ceux qui portent pour une courte balade ou une course, et de ceux qui se sentent maladroits avec un long tissu.</p>
+<p>Le mot « physiologique » compte : bébé doit être assis, les genoux plus hauts que les fesses, les jambes écartées en forme de M, le dos légèrement arrondi. Un porte-bébé où les jambes pendent tout droit n'offre pas cette position. Regarde aussi dans la notice si le modèle convient dès la naissance, et à partir de quel poids.</p>
+<p><a href="{AMZ:porte bebe physiologique naissance}" rel="sponsored nofollow noopener" target="_blank">Voir les porte-bébés physiologiques</a></p>
+<p>Pour comparer les modèles précis, notre <a href="{R}meilleur-porte-bebe/">comparatif des meilleurs porte-bébés</a> détaille les réglages, les âges et les normes de chacun.</p>
+<h2>Et la sling, le mei-tai ?</h2>
+<p>La <strong>sling</strong> est une écharpe courte avec deux anneaux : rapide à mettre, pratique pour les allers-retours, mais elle porte bébé sur une seule épaule. Le <strong>mei-tai</strong> est un entre-deux : un panneau de tissu avec des bretelles à nouer. Ces deux options séduisent les parents qui portent déjà et veulent un deuxième moyen de portage.</p>
+<p><a href="{AMZ:sling porte bebe anneaux}" rel="sponsored nofollow noopener" target="_blank">Voir les slings</a></p>
+<h2>Les règles de sécurité, quel que soit ton choix</h2>
+<ul>
+<li><strong>Visage toujours visible</strong> et dégagé : tu dois voir son nez et sa bouche, rien ne doit les couvrir.</li>
+<li><strong>Menton décollé de la poitrine</strong> : la tête de bébé ne doit pas tomber en avant, pour qu'il respire bien.</li>
+<li><strong>Assez haut pour l'embrasser</strong> : en penchant la tête, tu dois pouvoir poser un bisou sur le sommet de son crâne.</li>
+<li><strong>Bien serré</strong> : bébé ne doit pas s'affaisser quand tu te penches légèrement.</li>
+<li><strong>Dos soutenu</strong>, avec sa courbure naturelle.</li>
+</ul>
+<p>En cas de doute, surtout pour un bébé prématuré, de petit poids ou avec un souci de santé, demande conseil à ta sage-femme ou au pédiatre avant de porter.</p>
+<h2>Lequel mettre sur ta liste de naissance ?</h2>
+<p>Si tu hésites, voici une règle simple. Mets une <strong>écharpe extensible</strong> sur la liste si tu veux porter beaucoup les premiers mois, à la maison comme dehors. Mets plutôt un <strong>porte-bébé physiologique évolutif</strong> si tu veux un seul achat qui dure, utilisable par les deux parents sans apprentissage. Et si le budget des proches le permet, les deux se complètent très bien : l'écharpe pour les premières semaines, le porte-bébé ensuite.</p>
+<p>Un conseil : essaie avant de choisir. Certaines boutiques de puériculture et associations de portage prêtent ou louent du matériel. Ajoute ensuite le modèle exact à ta liste, et coche-le dans notre <a href="{R}checklist/">checklist de la liste de naissance</a>. Si tu hésites encore sur la poussette, notre guide <a href="{R}comment-choisir-sa-poussette/">pour choisir sa poussette</a> t'aide à voir ce que le portage remplace ou non.</p>
+""",
+  faq=[("Porte-bébé ou écharpe pour un nouveau-né ?", "Les deux conviennent si le porte-bébé est prévu dès la naissance. L'écharpe s'adapte plus finement à un tout petit bébé ; le porte-bébé est plus rapide à mettre. Vérifie toujours le poids minimum dans la notice."),
+       ("Jusqu'à quel âge peut-on porter bébé ?", "Cela dépend du moyen de portage et du poids maximum indiqué par le fabricant. Une écharpe tissée ou un porte-bébé évolutif avec ceinture ventrale permettent souvent de porter plus longtemps qu'une écharpe extensible."),
+       ("Faut-il mettre un porte-bébé sur sa liste de naissance ?", "Oui si tu comptes porter ton bébé : c'est un cadeau utile, souvent cher, que les proches aiment offrir. Note le modèle exact après l'avoir essayé, car le confort dépend beaucoup de ta morphologie."),
+       ("L'écharpe de portage est-elle difficile à nouer ?", "Les premières fois, oui un peu. Avec une écharpe extensible, on prend vite le pli en quelques essais. Un atelier de portage ou les conseils d'une sage-femme aident beaucoup.")],
+  short="Porte-bébé ou écharpe")
