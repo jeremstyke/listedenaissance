@@ -2722,3 +2722,61 @@ g("porte-bebe-ou-echarpe-de-portage/",
        ("Faut-il mettre un porte-bébé sur sa liste de naissance ?", "Oui si tu comptes porter ton bébé : c'est un cadeau utile, souvent cher, que les proches aiment offrir. Note le modèle exact après l'avoir essayé, car le confort dépend beaucoup de ta morphologie."),
        ("L'écharpe de portage est-elle difficile à nouer ?", "Les premières fois, oui un peu. Avec une écharpe extensible, on prend vite le pli en quelques essais. Un atelier de portage ou les conseils d'une sage-femme aident beaucoup.")],
   short="Porte-bébé ou écharpe")
+
+AUTO_META['comment-choisir-lit-parapluie/'] = ('🧳', 'ciel')
+g("comment-choisir-lit-parapluie/",
+  "Comment choisir un lit parapluie : poids, pliage, matelas",
+  "Comment choisir un lit parapluie : poids, pliage et matelas",
+  "Comment choisir un lit parapluie pour bébé : poids, pliage, matelas, rehausseur, norme NF EN 716 et usage voyage ou chez les grands-parents. Nos conseils clairs.",
+  """
+<p><strong>En bref</strong> : un bon lit parapluie est conforme à la norme NF EN 716, se plie sans prise de tête, pèse un poids que tu acceptes de porter, et s'utilise avec un seul matelas, bien ajusté. Le reste (rehausseur, roulettes, panneau en filet, sac) dépend de ton usage : voyages fréquents, lit d'appoint chez les grands-parents ou deuxième couchage à la maison.</p>
+<p>Le lit parapluie, c'est le lit qui suit bébé partout : chez papi et mamie, en vacances, chez des amis, ou dans le salon pour la sieste. Comme il est moins cher qu'un lit à barreaux, on a tendance à le choisir vite. Pourtant, entre un modèle qu'on emporte tous les mois et un modèle qui reste monté chez les grands-parents, les bons critères ne sont pas les mêmes.</p>
+{CTA}
+<h2>Le tableau pour choisir selon ton usage</h2>
+<table>
+<thead><tr><th>Ton usage</th><th>Ce qui compte le plus</th><th>Ce qui compte moins</th></tr></thead>
+<tbody>
+<tr><td>Voyages fréquents (train, avion, voiture)</td><td>Poids léger, pliage rapide, sac de transport</td><td>Rehausseur, table à langer</td></tr>
+<tr><td>Lit d'appoint chez les grands-parents</td><td>Stabilité, bon matelas, rehausseur pour les premiers mois</td><td>Poids, encombrement plié</td></tr>
+<tr><td>Deuxième couchage à la maison</td><td>Roulettes, panneau en filet pour voir bébé</td><td>Sac de transport</td></tr>
+<tr><td>Bébé de moins de 6 mois</td><td>Rehausseur (niveau nacelle) pour ne pas te casser le dos</td><td>Hauteur des côtés pour plus tard</td></tr>
+</tbody>
+</table>
+<h2>La norme NF EN 716 : le premier réflexe</h2>
+<p>Un lit parapluie est un lit pliant pour enfant. En Europe, ces lits relèvent de la norme <strong>NF EN 716</strong>, qui encadre notamment la stabilité, les dimensions, l'espace entre les éléments et le verrouillage du système de pliage. Vérifie qu'elle est indiquée sur l'emballage ou la notice. C'est encore plus important pour un lit d'occasion : si la notice a disparu ou si un loquet ferme mal, passe ton chemin.</p>
+<h2>Le poids et le pliage : ce que tu vas porter</h2>
+<p>Les lits parapluie classiques sont assez lourds, car ils ont un fond rigide et un cadre solide. Les modèles « voyage » sont nettement plus légers, mais souvent plus bas et plus petits. Regarde le poids indiqué sur la fiche avant d'acheter, et pose-toi une question simple : vais-je le porter souvent, ou le monter une fois pour toutes ?</p>
+<p>Pour le pliage, le plus pratique est un système où l'on tire sur le centre du fond et où les côtés se replient d'un coup. Avant le premier voyage, entraîne-toi à le monter et à le plier à la maison : beaucoup de parents découvrent la manœuvre un soir de vacances, avec bébé fatigué dans les bras.</p>
+<p><a href="{AMZ:lit parapluie leger voyage}" rel="sponsored nofollow noopener" target="_blank">Voir les lits parapluie légers pour le voyage</a></p>
+<h2>Le matelas : la vraie question de sécurité</h2>
+<p>Le lit parapluie est souvent vendu avec un matelas fin, parfois appelé « galette », qui se pose sur le fond. Beaucoup de parents le trouvent dur et veulent en ajouter un autre par-dessus. Attention : les notices de ces lits rappellent qu'il ne faut <strong>jamais utiliser plus d'un matelas</strong> dans le lit. Un deuxième matelas réduit la hauteur des côtés et peut créer des espaces où bébé se coince.</p>
+<p>Si tu veux plus de confort, remplace la galette par un matelas de lit parapluie <strong>aux dimensions exactes</strong> du lit, prévu pour cet usage, et ne garde que lui. Il ne doit pas rester d'espace entre le matelas et les côtés.</p>
+<p><a href="{AMZ:matelas lit parapluie 60x120}" rel="sponsored nofollow noopener" target="_blank">Voir les matelas pour lit parapluie</a></p>
+<p>Pour tout savoir sur la fermeté et les dimensions, notre guide <a href="{R}comment-choisir-matelas-bebe/">pour choisir un matelas bébé</a> donne les repères utiles.</p>
+<h2>Le rehausseur : utile les premiers mois</h2>
+<p>Un lit parapluie est bas : se pencher dix fois par nuit pour coucher un nouveau-né fatigue vite le dos. Certains modèles ont un <strong>rehausseur</strong>, un second niveau en hauteur, à la manière d'une nacelle. Il s'utilise seulement tant que bébé ne se retourne pas et ne s'assoit pas, et jusqu'au poids indiqué dans la notice. Ensuite, on l'enlève et bébé dort au niveau bas.</p>
+<p><a href="{AMZ:lit parapluie avec rehausseur}" rel="sponsored nofollow noopener" target="_blank">Voir les lits parapluie avec rehausseur</a></p>
+<h2>Les petits plus qui changent la vie</h2>
+<ul>
+<li><strong>Panneaux en filet</strong> sur les côtés : tu vois bébé et l'air circule mieux.</li>
+<li><strong>Roulettes</strong> (avec frein) : pratique pour le déplacer d'une pièce à l'autre.</li>
+<li><strong>Ouverture latérale</strong> en tissu : utile quand l'enfant grandit et veut sortir seul pour la sieste.</li>
+<li><strong>Sac de transport</strong> solide : il protège le lit et se range facilement dans le coffre.</li>
+</ul>
+<p>La table à langer clipsable ou les accessoires d'éveil sont agréables, mais rarement indispensables : ce sont souvent les premières pièces qui restent au fond du placard.</p>
+<h2>Bien coucher bébé dans un lit parapluie</h2>
+<ul>
+<li>Sur le dos, dans une turbulette, sans couette, oreiller, tour de lit ni peluche.</li>
+<li>Un seul matelas, bien ajusté, et rien d'autre au fond du lit.</li>
+<li>Tous les verrous du cadre bien enclenchés avant d'y mettre bébé : vérifie-les à chaque montage.</li>
+<li>Loin des cordons de rideaux, des fenêtres et des sources de chaleur.</li>
+</ul>
+<p>Pour un bébé né prématuré ou avec un souci de santé, demande conseil à ta sage-femme ou au pédiatre.</p>
+<h2>Faut-il le mettre sur ta liste de naissance ?</h2>
+<p>Oui si tu sais déjà que bébé dormira régulièrement ailleurs : grands-parents, résidence secondaire, vacances. C'est un cadeau utile que les proches aiment offrir, et qu'on utilise plusieurs années. Si tu voyages peu, un modèle d'occasion conforme, ou un prêt dans la famille, suffit souvent. Pense aussi à notre guide sur <a href="{R}materiel-bebe-chez-les-grands-parents/">le matériel bébé chez les grands-parents</a>, et coche-le dans ta <a href="{R}checklist/">checklist de la liste de naissance</a>.</p>
+""",
+  faq=[("Peut-on mettre un deuxième matelas dans un lit parapluie ?", "Non. Les notices des lits parapluie indiquent de ne jamais utiliser plus d'un matelas. Pour plus de confort, remplace la galette d'origine par un seul matelas aux dimensions exactes du lit."),
+       ("À partir de quel âge utiliser un lit parapluie ?", "Dès la naissance si le modèle le prévoit, avec un matelas bien ajusté. Le rehausseur, quand il existe, sert seulement les premiers mois, jusqu'au poids et à l'âge indiqués dans la notice."),
+       ("Quelle norme pour un lit parapluie ?", "Les lits pliants pour enfant relèvent de la norme NF EN 716. Vérifie qu'elle figure sur l'emballage ou la notice, surtout pour un lit d'occasion."),
+       ("Faut-il mettre un lit parapluie sur sa liste de naissance ?", "Oui si bébé dormira souvent ailleurs, chez les grands-parents ou en vacances. Si c'est rare, un prêt ou un modèle d'occasion conforme suffit.")],
+  short="Choisir un lit parapluie")

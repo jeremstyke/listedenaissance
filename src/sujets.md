@@ -13,7 +13,7 @@
 - [x] cadeau-naissance-collegue/ | cadeau de naissance pour une collègue | cagnotte de bureau, idées collectives, montant habituel, mot à écrire
 - [x] porte-bebe-ou-echarpe-de-portage/ | porte-bébé ou écharpe de portage | comparatif clair, selon l'âge et l'usage
 - [x] siege-auto-pivotant-ou-pas/ | siège auto pivotant ou pas | avantages, prix, voitures
-- [ ] comment-choisir-lit-parapluie/ | comment choisir un lit parapluie | poids, pliage, matelas, usage voyage
+- [x] (15 déc 2026) comment-choisir-lit-parapluie/ | comment choisir un lit parapluie | poids, pliage, matelas, usage voyage
 - [ ] comment-choisir-biberon/ | comment choisir un biberon | verre ou plastique, tétines, anti-coliques
 - [ ] comment-choisir-tapis-d-eveil/ | comment choisir un tapis d'éveil | arches, lavable, taille, évolutif
 - [ ] livre-audio-grossesse/ | livre audio grossesse | écouter des livres pendant la grossesse, le repos et les tétées de nuit (mains libres, yeux fermés), idées de genres, matériel simple (casque, enceinte) avec {AMZ}, lien {AUDIBLE} vers l'essai gratuit en bonne place ; idée cadeau pour future maman (relie cadeau-future-maman/)
