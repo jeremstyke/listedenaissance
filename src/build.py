@@ -168,7 +168,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, extra_head='', cls='
 <nav class="sites" aria-label="Nos autres sites"><p class="sites-t">Découvrez aussi nos autres sites</p><div class="sites-g"><a href="https://vieillir-chez-soi.fr/"><img src="https://vieillir-chez-soi.fr/assets/favicon.svg" alt="" width="40" height="40" loading="lazy"><span><strong>Vieillir chez soi</strong><small>Rester autonome à la maison</small></span></a><a href="https://lesoiseauxdujardin.fr/"><img src="https://lesoiseauxdujardin.fr/assets/favicon.svg" alt="" width="40" height="40" loading="lazy"><span><strong>Les oiseaux du jardin</strong><small>Nourrir et observer les oiseaux</small></span></a><a href="https://malistedemariage.fr/"><img src="https://malistedemariage.fr/assets/favicon.svg" alt="" width="40" height="40" loading="lazy"><span><strong>Ma liste mariage</strong><small>La liste de mariage simple</small></span></a><a href="https://qui-offre-a-qui.fr/"><img src="https://qui-offre-a-qui.fr/assets/favicon.svg" alt="" width="40" height="40" loading="lazy"><span><strong>Qui offre à qui</strong><small>Tirage au sort de cadeaux gratuit</small></span></a></div></nav>
 <p class="disc">{DISCLOSURE} Les prix et les conditions d'Amazon peuvent changer : vérifie-les avant d'acheter. © {YEAR} {DOMAIN}</p>
 </div></footer>
-<script src="{R}assets/track.js?v=2" defer></script>
+<script src="{R}assets/track.js?v=3" defer></script>
 </body>
 </html>
 '''
