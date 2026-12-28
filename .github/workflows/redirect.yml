@@ -1,0 +1,24 @@
+name: Renvois vers JDJWeb
+# 28 déc 2026 (Jeremy) : le site a déménagé sur https://jeremstyke.github.io/jdjweb/malistebebe/ ; chaque page de docs/ renvoie vers la même page là-bas.
+on:
+  push:
+    branches: [main]
+    paths: ['docs/**']
+  schedule:
+    - cron: '52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  redirect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renvois
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/jeremstyke/jeremstyke.github.io/main/.work/jdjweb/guides.py -o /tmp/guides.py
+          python3 /tmp/guides.py redirect docs malistebebe
+          git config user.name "github-actions[bot]"
+          git config user.email "41898499+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          git diff --cached --quiet || (git commit -m "Renvois vers JDJWeb" && git push)
