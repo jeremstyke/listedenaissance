@@ -31,6 +31,19 @@ def amz(q):
 
 def esc(s): return html.escape(s, quote=True)
 
+# 28 déc 2026 (Jeremy) : encart parrainage Joko (cashback), dans les guides seulement, jamais dans les tops (pour ne pas
+# détourner les commissions Amazon). Lien et code de parrainage de Jeremy.
+def joko_box(tu=False):
+    v = (lambda a, b: a) if tu else (lambda a, b: b)
+    return ('<aside class="joko" style="margin:30px 0;padding:18px 18px 16px;border-radius:18px;background:linear-gradient(135deg,#E9F8EF,#F6FCF8);border:1px solid #BFE6CD;color:#14361F">'
+            '<p style="margin:0 0 6px;font-weight:800;font-size:18px">💚 ' + v('Récupère', 'Récupérez') + ' de l\'argent sur ' + v('tes', 'vos') + ' achats</p>'
+            '<p style="margin:0 0 12px;line-height:1.5">Avec l\'appli gratuite Joko, une partie de ' + v('tes', 'vos') + ' achats ' + v('t\'est', 'vous est') + ' remboursée chez plus de 4 000 marques. '
+            'Avec le code <b style="letter-spacing:.04em">ttadtw</b> à l\'inscription, ' + v('tu reçois', 'vous recevez') + ' 5 € de bonus, versés une fois 5 € de cashback cumulés dans les 90 jours.</p>'
+            '<p style="margin:0;display:flex;flex-wrap:wrap;gap:10px;align-items:center">'
+            '<a href="https://hellojoko.app.link/tyX38HoTyP" rel="sponsored nofollow noopener" target="_blank" style="display:inline-block;background:#1F9D55;color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:12px">Télécharger Joko</a>'
+            '<span style="font-size:14px">Code : <b>ttadtw</b></span></p>'
+            '<p style="margin:10px 0 0;font-size:12.5px;opacity:.75">Lien de parrainage : si ' + v('tu t\'inscris', 'vous vous inscrivez') + ', nous recevons aussi un bonus. Pour ' + v('tes', 'vos') + ' achats sur Amazon, ' + v('passe', 'passez') + ' plutôt par nos liens pour nous soutenir.</p></aside>')
+
 # Couleur et emoji de chaque guide
 META = {
   'liste-de-naissance-amazon/': ('🎁', 'peche'),
@@ -423,6 +436,7 @@ def build():
     for x in GUIDES:
         ex_html, ex_faq = EXTRA.get(x['slug'], ('', []))
         fh, fs = faq_block(x['faq'] + ex_faq)
+        if not x['slug'].startswith('meilleur'): fh = joko_box(tu=True) + fh
         body = pick_box_guide(pick_box(x['body'] + ex_html), x['slug']).replace('{CTA}', CTA).replace('{PRINTLIST}', PRINTLIST).replace('{MSGS}', messages_html())
         body = re.sub(r'\{AUDIBLE:([A-Z0-9]{10})\}', lambda m: 'https://www.amazon.fr/hz/audible/mlp/mfpdp/' + m.group(1) + '?actionCode=AMSTM1450129210001&tag=' + TAG, body)
         body = body.replace('{AUDIBLE}', 'https://www.amazon.fr/hz/audible/mlp?actionCode=AMSTM1450129210001&tag=' + TAG)
